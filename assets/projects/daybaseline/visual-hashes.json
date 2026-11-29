@@ -1,0 +1,65 @@
+{
+  "overview.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview with the sleep summary, nutrition targets, and weight trend.",
+    "size": [
+      1440,
+      960
+    ],
+    "sha256": "0585ed6b939e08b02098f775f235c96cfea3371907c2dcd0ff2d221f3a9ae04f",
+    "bytes": 90562
+  },
+  "overview-mobile.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview rendered in a 390 × 844 browser frame.",
+    "size": [
+      390,
+      844
+    ],
+    "sha256": "3e5cdae08851dbe40cf5f8fbc44bd853f54d26515de5a256fd259a07673948da",
+    "bytes": 32754
+  },
+  "sleep.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Nightly sleep and the 30-day sleep trend.",
+    "size": [
+      1440,
+      960
+    ],
+    "sha256": "470b100e82c2eec5cc7b9b73eb674a6c56221e51688f24794b09c766693a443c",
+    "bytes": 60144
+  },
+  "strength.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Training Log with the 90-day dumbbell bench press performance view.",
+    "size": [
+      1440,
+      960
+    ],
+    "sha256": "ab5fafaee34476b2ecc8378774af3ecb2ea650fadb16f71a38e03a98663c4de1",
+    "bytes": 66392
+  },
+  "insights.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview with its Health advice evidence expanded to 30 days.",
+    "size": [
+      1440,
+      960
+    ],
+    "sha256": "727d63fa243668d17ff843a39c88ffe632dfae5f167f1ab000015ab6a91e13f6",
+    "bytes": 71664
+  },
+  "card.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview detail for the project card.",
+    "size": [
+      1440,
+      960
+    ],
+    "sha256": "f1cdb1152eeed8b3322303bd18799da8801848e1a67601be4c5238545f0cc8cf",
+    "bytes": 84970
+  },
+  "social-preview.png": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Share card with an actual Daily Overview capture.",
+    "size": [
+      1200,
+      630
+    ],
+    "sha256": "2beb5ed2f4f1ccecec95ef6e97a4b5dd31d71040ac0ec1538634e7e45627165f",
+    "bytes": 161106
+  }
+}
