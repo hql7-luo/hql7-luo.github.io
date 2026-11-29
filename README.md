@@ -11,6 +11,7 @@ GitHub Pages serves the static files from the repository root on `main`:
 ```text
 index.html
 projects/
+demos/
 app.js
 style.css
 assets/
@@ -23,7 +24,7 @@ assets/
 .nojekyll
 ```
 
-Edit these root files directly. There is no package manager, framework bundle, runtime backend or build step. Each HTML page contains its English default markup and an embedded `translations` JSON dictionary with every key the page uses (including shared interface labels); update both languages and the default markup together. Local vanilla JavaScript handles language preference, navigation, motion and image dialogs.
+Edit these root files directly. There is no package manager, framework bundle, runtime backend or build step. Each portfolio page contains its English default markup and an embedded `translations` JSON dictionary with every key the page uses (including shared interface labels); update both languages and the default markup together. Local vanilla JavaScript handles language preference, navigation, motion and image dialogs.
 
 ### Design (Interactive Business, October 2026)
 
@@ -31,7 +32,7 @@ The whole site uses one design system defined at the top of `style.css`: colors,
 
 - Homepage: a results board with three tabs (supply chain, LLM pricing analysis, knowledge assistant), three featured cards with Problem / What I did / Takeaway, team coursework rows with a slide thumbnail, and a "More projects" shelf. The shelf moves with drag, the arrow buttons, a trackpad's horizontal swipe or the keyboard arrows; the ordinary mouse wheel always scrolls the page.
 - Project pages: back link and position (n / 18), a business-first hero, an "On this page" menu, an image viewer (previous / next, zoom, Escape, focus return), and next / previous project links in homepage order. Analytics, AI-system and product cases use section orders suited to their content.
-- Demo buttons sit right under each case's one-line summary, so they are visible on the first screen. Links to demos carry the page language (`?lang=`), and the standalone demos (replenishment, supply-chain explorer, tariff, brands, rideshare, ROI, Cut Log, What to Eat Today) open in the site's language; the four analysis demos also link back to their case study. The featured cards link straight to their demos, and More projects has a View all button that lays the cards out as a grid.
+- Demo buttons sit right under each case's one-line summary, so they are visible on the first screen. Bilingual demos (replenishment, supply-chain explorer, tariff, brands, rideshare, ROI, What to Eat Today) open in the site's language via `?lang=`. The DayBaseline demo is in English. The four analysis demos also link back to their case study. The featured cards link straight to their demos, and More projects has a View all button that lays the cards out as a grid.
 - `app.js` has three parts: shared behaviour, homepage interactions and project-page interactions. Language priority: a link's `?lang=` value, except after Back / Forward, where the visitor's latest choice wins; otherwise the stored choice, then the browser language.
 
 The ignored `portfolio-v2-demo/`, its generator and local staging/backups are historical files. They contain older content and assets and must not be used to regenerate or overwrite the current production files.
@@ -47,7 +48,7 @@ Personal facts were updated against the supplied English Resume in October 2026.
 5. AutoZone Workforce Optimization & Demand Forecasting: UW QMETH 450 team project, Sep–Dec 2025
 6. Gen Z Consumer Spending Analytics: UW IS 445 team project, Mar–Jun 2025
 
-Twelve more projects sit in the "More projects" shelf, in this order: Supply Chain Decision Intelligence, Marketing Experimentation & Growth Strategy, AI Talk vs. AI Results, AI Infrastructure Value Chain, Chinese Consumer Brands Going Global, NYC Rideshare Economics, LLM Selection & ROI, Customer Investigation Skill, Export Sales Intelligence, FengShui Layout Planner, What to Eat Today and Cut Log. ColorBox AI was removed from the site in October 2026; its source stays in its own repository. Detailed project descriptions preserve accurate information beyond the Resume.
+Twelve more projects sit in the "More projects" shelf, in this order: Supply Chain Decision Intelligence, Marketing Experimentation & Growth Strategy, AI Talk vs. AI Results, AI Infrastructure Value Chain, Chinese Consumer Brands Going Global, NYC Rideshare Economics, LLM Selection & ROI, Customer Investigation Skill, Export Sales Intelligence, FengShui Layout Planner, What to Eat Today and DayBaseline. ColorBox AI was removed from the site in October 2026; its source stays in its own repository. Detailed project descriptions preserve accurate information beyond the Resume.
 
 - English and Chinese pages with persisted language preference
 - Experience, education, skills and contact sections
@@ -72,7 +73,7 @@ Demand Forecast + Replenishment LP (independent project, Nov 2026) uses real M5 
 
 The [replenishment live demo](https://hql7-luo.github.io/demos/replenishment/) is copied unchanged from `web_demo/` in [hql7-luo/demand-forecast-inventory-optimization](https://github.com/hql7-luo/demand-forecast-inventory-optimization) at commit `fcf123d` (rebuild with `scripts/build_web_demo.py --out <site>/demos/replenishment` there). It opens with the tight-storage preset (2.5 days of storage), where the LP was cheaper in 60 of 77 seven-day windows; Base limits is one click away. It re-solves the project's LP in the browser with highs-js 1.16.0 (MIT, served locally under `demos/replenishment/vendor/`) for 83 real test evenings, and replays the next 7 days on real sales against the order-up-to rule. The page is bilingual (`?lang=en` / `?lang=zh`, and it follows the site's stored language). `node scripts/check-replenishment-demo.mjs` checks the file hashes in its manifest and that the browser LP reaches the same optimal cost as Python on six evenings.
 
-The [Cut Log live demo](https://hql7-luo.github.io/demos/cut-log/) is the single-file offline build (`npm run build:demo`) of [hql7-luo/cut-log-bilingual](https://github.com/hql7-luo/cut-log-bilingual) at commit `2fa7c31`, with a canonical link, a description and one language line added to its head (see `assets/projects/cut-log/SOURCES.md`). It runs entirely in the browser with sample records, makes no network requests, and opens in the site's stored language unless the link sets `?lang=`.
+[DayBaseline](https://hql7-luo.github.io/projects/daybaseline.html) is an independent health and fitness analytics platform that brings nutrition, sleep, strength training and weight into one daily view. The [English live demo](https://hql7-luo.github.io/demos/daybaseline/) is a single-file build (`npm run build:demo`) of [hql7-luo/daybaseline](https://github.com/hql7-luo/daybaseline). It opens with fictional records and saves visitors' edits in the browser. Supabase sync and Muse automations for Apple Health sleep and reports are optional features of private deployments. The former case and demo URLs redirect to DayBaseline and preserve the original query and fragment.
 
 Customer Investigation Skill now has a bilingual case study in the secondary builds section. Its two visual concepts show the implemented investigation workflow and a source-derived fictional Aurora report summary with actual score dimensions. No public web demo or real customer result is claimed. Both language pairs are copied unchanged from the MIT-licensed skill repository; hashes and sources are retained under `assets/projects/foreign-customer-investigation/`.
 
@@ -88,9 +89,9 @@ Open [http://localhost:8000/](http://localhost:8000/). Use `?lang=en` or `?lang=
 
 Changes to these local files do not update the public site until they are committed and pushed to the configured GitHub Pages branch.
 
-Search discovery uses `robots.txt` and `sitemap.xml`. Run `node scripts/check-site-navigation.mjs` after adding or renaming a page; CI checks canonical routes, every local link and fragment, and complete sitemap coverage (including the supply-chain explorer).
+Search discovery uses `robots.txt` and `sitemap.xml`. Run `node scripts/check-site-navigation.mjs` after adding or renaming a page; CI checks canonical routes, local links and fragments, the two DayBaseline redirects and complete sitemap coverage.
 
-Bilingual HTML, local and responsive image references, selected visual hashes and image-size limits are checked with `node scripts/check-portfolio-pages.mjs`. B2B, meal-decision and knowledge-governance cases reuse their actual source-project visuals, and the Cut Log case uses captures of its hosted demo, with provenance in each assets folder. Image dialogs preserve the currently selected mobile image and allow detail inspection. The knowledge-assistant case has a small review-flow simulator (stage the fictional 144 to 180 update, approve or reject it, refresh the index) built from the recorded run's screens, and English and Chinese scene captions for its silent video. Four large charts (stockout risk matrix, governance workflow, ROI break-even, tariff cost components) are shown as lossless WebP copies of their PNGs, with identical pixels and 40–71% fewer bytes; the PNGs stay as the verified copies and social previews.
+Bilingual HTML, local and responsive image references, selected visual hashes and image-size limits are checked with `node scripts/check-portfolio-pages.mjs`. B2B, meal-decision and knowledge-governance cases reuse their actual source-project visuals, and the DayBaseline case uses captures of its English demo, with provenance in each assets folder. Image dialogs preserve the currently selected mobile image and allow detail inspection. The knowledge-assistant case has a small review-flow simulator (stage the fictional 144 to 180 update, approve or reject it, refresh the index) built from the recorded run's screens, and English and Chinese scene captions for its silent video. Four large charts (stockout risk matrix, governance workflow, ROI break-even, tariff cost components) are shown as lossless WebP copies of their PNGs, with identical pixels and 40–71% fewer bytes; the PNGs stay as the verified copies and social previews.
 
 Supply-chain publication checks run in CI: `node --check demos/supply-chain/demo.js` and `node scripts/check-supply-chain.mjs`. These reconcile the 200-series payload and KPIs, holdout/future forecast splits, bilingual case keys, and chart image hashes.
 
