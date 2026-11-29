@@ -2,15 +2,20 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { dirname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runInNewContext } from 'node:vm';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://hql7-luo.github.io';
 // These paths are separate repositories' Pages deployments, checked as external links.
 const projectSites = new Set(['china-brands-going-global', 'llm-selection-roi',
   'rideshare-platform-economics', 'tariff-sourcing-decision', 'what-to-eat-today']);
+const redirects = new Map([
+  ['projects/cut-log.html', 'projects/daybaseline.html'],
+  ['demos/cut-log/index.html', 'demos/daybaseline/index.html'],
+]);
 const pages = ['index.html', ...readdirSync(resolve(root, 'projects'))
   .filter(file => file.endsWith('.html')).map(file => `projects/${file}`), 'demos/supply-chain/index.html',
-  'demos/replenishment/index.html', 'demos/cut-log/index.html'];
+  'demos/replenishment/index.html', 'demos/daybaseline/index.html'].filter(file => !redirects.has(file));
 const assert = (ok, message) => { if (!ok) throw new Error(message); };
 const read = file => readFileSync(resolve(root, file), 'utf8');
 const route = file => '/' + file.replace(/index\.html$/, '');
@@ -29,12 +34,36 @@ for (const file of pages) {
     assert(existsSync(target), `${file}: missing link target ${href}`);
     if (statSync(target).isDirectory()) target = resolve(target, 'index.html');
     assert(existsSync(target), `${file}: missing directory index for ${href}`);
+    assert(!redirects.has(relative(root, target).split(sep).join('/')), `${file}: link points to an old route ${href}`);
     if (url.hash && target.endsWith('.html')) {
       const id = decodeURIComponent(url.hash.slice(1));
       const ids = [...readFileSync(target, 'utf8').matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
       assert(ids.includes(id), `${file}: missing fragment ${href}`);
     }
     links++;
+  }
+}
+
+for (const [file, replacement] of redirects) {
+  const html = read(file);
+  const canonical = origin + route(replacement);
+  assert(html.includes(`rel="canonical" href="${canonical}"`), `${file}: wrong redirect canonical`);
+  assert(html.includes('name="robots" content="noindex,follow"'), `${file}: redirect should stay out of search results`);
+  const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+  const fallback = html.match(/<a\b[^>]*href="([^"]+)"/)?.[1];
+  assert(script && fallback, `${file}: missing redirect script or fallback link`);
+  const legacyUrl = origin + route(file);
+  assert(new URL(fallback, legacyUrl).href === canonical, `${file}: wrong fallback link`);
+  for (const suffix of ['', '?lang=zh&ref=bookmark#saved-section']) {
+    const source = new URL(legacyUrl + suffix);
+    let destination;
+    const location = {
+      search: source.search,
+      hash: source.hash,
+      replace: href => { destination = new URL(href, source).href; },
+    };
+    runInNewContext(script, { window: { location } }, { timeout: 100 });
+    assert(destination === canonical + suffix, `${file}: redirect did not preserve the original URL suffix`);
   }
 }
 
@@ -59,4 +88,4 @@ for (const [index, slug] of caseOrder.entries()) {
   assert(next === `${caseOrder[(index + 1) % caseOrder.length]}.html`, `${slug}: next card skips the homepage order`);
   assert(previous === `${caseOrder[(index + caseOrder.length - 1) % caseOrder.length]}.html`, `${slug}: previous link skips the homepage order`);
 }
-console.log(`Verified ${pages.length} canonical routes, ${links} internal links and complete sitemap coverage.`);
+console.log(`Verified ${pages.length} canonical routes, ${links} internal links, ${redirects.size} legacy redirects and complete sitemap coverage.`);
