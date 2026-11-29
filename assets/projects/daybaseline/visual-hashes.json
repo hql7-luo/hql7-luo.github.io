@@ -1,65 +1,65 @@
 {
   "overview.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview with the sleep summary, nutrition targets, and weight trend.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily Overview with sleep, recovery suggestions and completed workout burn.",
     "size": [
       1440,
       960
     ],
-    "sha256": "0585ed6b939e08b02098f775f235c96cfea3371907c2dcd0ff2d221f3a9ae04f",
-    "bytes": 90562
+    "sha256": "9ac9052768c65555571f00755cc8660de72753bcb693c93d02d37d448379f08c",
+    "bytes": 67360
   },
   "overview-mobile.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview rendered in a 390 × 844 browser frame.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily Overview captured in the mobile layout.",
     "size": [
       390,
       844
     ],
-    "sha256": "3e5cdae08851dbe40cf5f8fbc44bd853f54d26515de5a256fd259a07673948da",
-    "bytes": 32754
+    "sha256": "c497d52e94c835c0a9ae53b075489e14fa53513901f6ea8447205a91d5229cc3",
+    "bytes": 31180
   },
   "sleep.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Nightly sleep and the 30-day sleep trend.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Nightly sleep and the 30-day sleep trend.",
     "size": [
       1440,
       960
     ],
-    "sha256": "470b100e82c2eec5cc7b9b73eb674a6c56221e51688f24794b09c766693a443c",
-    "bytes": 60144
+    "sha256": "a4319cb84739fe77201cf9a09b9c5682bfa8d66415433c2a1e40f7622b65f722",
+    "bytes": 50566
   },
   "strength.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Training Log with the 90-day dumbbell bench press performance view.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Training Log showing the 90-day strength chart.",
     "size": [
       1440,
       960
     ],
-    "sha256": "ab5fafaee34476b2ecc8378774af3ecb2ea650fadb16f71a38e03a98663c4de1",
-    "bytes": 66392
+    "sha256": "ce93c51cb887cc6b2b45ebe416eaab541e4b79986dced38c2b79e1310f953302",
+    "bytes": 60080
   },
   "insights.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview with its Health advice evidence expanded to 30 days.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Health advice with the 30-day evidence expanded.",
     "size": [
       1440,
       960
     ],
-    "sha256": "727d63fa243668d17ff843a39c88ffe632dfae5f167f1ab000015ab6a91e13f6",
-    "bytes": 71664
+    "sha256": "fd27caddf30be8fa2fe9ee23eacc0bcf2f5a34bedeb1c5fd8e468031d8db53a3",
+    "bytes": 57744
   },
   "card.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Daily Overview detail for the project card.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily Overview used for the project card.",
     "size": [
       1440,
       960
     ],
-    "sha256": "f1cdb1152eeed8b3322303bd18799da8801848e1a67601be4c5238545f0cc8cf",
-    "bytes": 84970
+    "sha256": "9ac9052768c65555571f00755cc8660de72753bcb693c93d02d37d448379f08c",
+    "bytes": 67360
   },
   "social-preview.png": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ — Share card with an actual Daily Overview capture.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Share card incorporating the current Daily Overview capture.",
     "size": [
       1200,
       630
     ],
-    "sha256": "2beb5ed2f4f1ccecec95ef6e97a4b5dd31d71040ac0ec1538634e7e45627165f",
-    "bytes": 161106
+    "sha256": "fa47e619457211a31eac9199513c7089037243a7f4bc1f6c93e9448b953ab670",
+    "bytes": 168019
   }
 }
