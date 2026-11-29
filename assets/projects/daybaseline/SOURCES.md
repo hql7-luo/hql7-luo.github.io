@@ -1,6 +1,6 @@
 # DayBaseline image sources
 
-These images use the [English DayBaseline demo](https://hql7-luo.github.io/demos/daybaseline/) and [public source](https://github.com/hql7-luo/daybaseline). The offline HTML was generated with `npm run build:demo`. Its SHA-256 is `867e9674fb39a1f249458a0e8d6fb6dd36a3d415ea49482be9599455f2cbfa88`.
+These images use the [English DayBaseline demo](https://hql7-luo.github.io/demos/daybaseline/) and [public source](https://github.com/hql7-luo/daybaseline). The offline HTML was generated with `npm run build:demo`. Its SHA-256 is `e448f6ac0151149ae2be76cdcbbb6c1d8b1374f33dc93157e7a402c9757d1ce7`.
 
 The image set uses 1440 × 960 desktop and 390 × 844 mobile layouts. All screenshots show fictional demo records.
 
