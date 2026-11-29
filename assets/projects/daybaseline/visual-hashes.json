@@ -5,8 +5,8 @@
       1440,
       960
     ],
-    "sha256": "9ac9052768c65555571f00755cc8660de72753bcb693c93d02d37d448379f08c",
-    "bytes": 67360
+    "sha256": "693f839cefe427708bf32ea0ed6ff19468441ec9aca99b4851df7ae037f411ad",
+    "bytes": 67442
   },
   "overview-mobile.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily Overview captured in the mobile layout.",
@@ -41,8 +41,8 @@
       1440,
       960
     ],
-    "sha256": "fd27caddf30be8fa2fe9ee23eacc0bcf2f5a34bedeb1c5fd8e468031d8db53a3",
-    "bytes": 57744
+    "sha256": "00ef5f4500d3d516f9c925754b9e9aefc0b6aab6cecf3ef2ded5fb9e9ef5890b",
+    "bytes": 58250
   },
   "card.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily Overview used for the project card.",
@@ -50,8 +50,8 @@
       1440,
       960
     ],
-    "sha256": "9ac9052768c65555571f00755cc8660de72753bcb693c93d02d37d448379f08c",
-    "bytes": 67360
+    "sha256": "693f839cefe427708bf32ea0ed6ff19468441ec9aca99b4851df7ae037f411ad",
+    "bytes": 67442
   },
   "social-preview.png": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Share card incorporating the current Daily Overview capture.",
@@ -59,7 +59,7 @@
       1200,
       630
     ],
-    "sha256": "fa47e619457211a31eac9199513c7089037243a7f4bc1f6c93e9448b953ab670",
-    "bytes": 168019
+    "sha256": "fb7dc679689340259bf51a2338c1a8002c025bc34b2aa658d00e0966055d5faf",
+    "bytes": 167945
   }
 }
