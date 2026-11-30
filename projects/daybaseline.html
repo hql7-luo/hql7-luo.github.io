@@ -147,18 +147,42 @@
         </div>
         <div class="pj-flow">
           <p data-i18n="daybaseline.insights">The browser computes suggestions for a single day, the last 7 days or the last 30 days using the available records and goals. Open Review the evidence to check the date range, record coverage and measurements behind the suggestion.</p>
-          <p data-i18n="daybaseline.weight">The weight chart plots individual weigh-ins and a 7-day rolling average to make the trend easier to read.</p>
+          <p data-i18n="daybaseline.weight">Progress aligns weekly energy balance and average weight, with separate coverage for food and weigh-ins. Optional waist and body fat trends compare readings from the same source.</p>
           <div class="pj-gallery">
             <figure class="pj-fig">
               <div class="pj-fig-frame">
-                <button class="pj-zoom" type="button" data-zoom aria-label="Expand image of sleep trends" data-i18n="daybaseline.sleepZoom" data-i18n-attr="aria-label">
-                  <img src="../assets/projects/daybaseline/sleep.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Sleep view in DayBaseline with fictional nightly records and a sleep duration trend" data-i18n="daybaseline.sleepAlt" data-i18n-attr="alt">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand image of nutrition against daily targets" data-i18n="daybaseline.nutritionZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/nutrition.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Daily calories and targets with a food-source breakdown from fictional logs" data-i18n="daybaseline.nutritionAlt" data-i18n-attr="alt">
                   <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
                 </button>
               </div>
               <figcaption>
-                <h3 data-i18n="daybaseline.sleepTitle">Sleep duration and schedule</h3>
-                <p data-i18n="daybaseline.sleepBody">Review bed and wake times, estimated sleep stages and duration trends over 7 or 30 days.</p>
+                <h3 data-i18n="daybaseline.nutritionTitle">Nutrition against daily targets</h3>
+                <p data-i18n="daybaseline.nutritionBody">Use one chart to switch between calories and macros across 7, 30 or 90 days. The food breakdown shows frequent foods and leading calorie and protein sources.</p>
+              </figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <div class="pj-fig-frame">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand image of sleep trends" data-i18n="daybaseline.sleepZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/sleep.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Sleep schedule and recovery trends using fictional records" data-i18n="daybaseline.sleepAlt" data-i18n-attr="alt">
+                  <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
+                </button>
+              </div>
+              <figcaption>
+                <h3 data-i18n="daybaseline.sleepTitle">Sleep timing and recovery</h3>
+                <p data-i18n="daybaseline.sleepBody">Compare bedtime and wake time over 7 or 30 days. Recovery trends show recorded resting heart rate, HRV and sleep stages alongside a personal baseline when enough records exist.</p>
+              </figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <div class="pj-fig-frame">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand image of weekly energy and weight" data-i18n="daybaseline.progressZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/progress.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Aligned weekly charts for estimated calorie deficit and average weight using fictional records" data-i18n="daybaseline.progressAlt" data-i18n-attr="alt">
+                  <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
+                </button>
+              </div>
+              <figcaption>
+                <h3 data-i18n="daybaseline.progressTitle">Weekly energy and weight</h3>
+                <p data-i18n="daybaseline.progressBody">Select a week to compare estimated energy balance and average weight on the same timeline and review the coverage behind each point.</p>
               </figcaption>
             </figure>
             <figure class="pj-fig">
@@ -170,7 +194,19 @@
               </div>
               <figcaption>
                 <h3 data-i18n="daybaseline.strengthTitle">Strength performance over time</h3>
-                <p data-i18n="daybaseline.strengthBody">Use set history and personal bests to compare an exercise across sessions. Separate views show training volume and frequency.</p>
+                <p data-i18n="daybaseline.strengthBody">Use set history and personal bests to compare sessions for an exercise. Weekly activity shows minutes by sport and training days by muscle group.</p>
+              </figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <div class="pj-fig-frame">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand image of weekly activity mix" data-i18n="daybaseline.activityZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/activity.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Weekly time by workout type and training days by muscle group using fictional records" data-i18n="daybaseline.activityAlt" data-i18n-attr="alt">
+                  <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
+                </button>
+              </div>
+              <figcaption>
+                <h3 data-i18n="daybaseline.activityTitle">Weekly activity mix</h3>
+                <p data-i18n="daybaseline.activityBody">See weekly minutes for strength, basketball and other cardio, with training frequency by muscle group.</p>
               </figcaption>
             </figure>
             <figure class="pj-fig pj-fig-lead">
@@ -182,7 +218,7 @@
               </div>
               <figcaption>
                 <h3 data-i18n="daybaseline.insightsCaption">Evidence for each suggestion</h3>
-                <p data-i18n="daybaseline.insightsCaptionBody">Intake, weight, strength and sleep support the selected period. Training recommendations use the completed workout history and available recovery information.</p>
+                <p data-i18n="daybaseline.insightsCaptionBody">The overview highlights the suggested workout or recovery day, plus the next muscle in the rotation. Expand the evidence to check the records behind the advice.</p>
               </figcaption>
             </figure>
           </div>
@@ -288,29 +324,39 @@
     "daybaseline.exerciseBody": "Log a completed workout from Overview or Training. Add intensity, pace, or incline when available. Use either entry to log individual sets, then review strength trends in Training.",
     "daybaseline.reviewTitle": "Review the dashboard",
     "daybaseline.reviewBody": "Check how much of today's nutrition budget remains, the projected calorie balance, and last night's sleep. Review the next strength workout or open the calendar to revisit earlier days.",
-    "daybaseline.nutritionTitle": "A calorie budget that updates with your log",
-    "daybaseline.nutritionBody": "Projected daily burn adds the extra burn from completed workouts to a daily baseline. Subtract logged intake to see the estimated deficit or surplus as you log. The 7- and 30-day averages show coverage and exclude days without intake records. Confirmed complete days contribute to daily burn calibration.",
+    "daybaseline.nutritionTitle": "Nutrition against daily targets",
+    "daybaseline.nutritionBody": "Use one chart to switch between calories and macros across 7, 30 or 90 days. The food breakdown shows frequent foods and leading calorie and protein sources.",
     "daybaseline.insightsTitle": "See the trends and check the evidence",
     "daybaseline.insights": "The browser computes suggestions for a single day, the last 7 days or the last 30 days using the available records and goals. Open Review the evidence to check the date range, record coverage and measurements behind the suggestion.",
-    "daybaseline.weight": "The weight chart plots individual weigh-ins and a 7-day rolling average to make the trend easier to read.",
+    "daybaseline.weight": "Progress aligns weekly energy balance and average weight, with separate coverage for food and weigh-ins. Optional waist and body fat trends compare readings from the same source.",
     "daybaseline.sleepZoom": "Expand image of sleep trends",
-    "daybaseline.sleepAlt": "Sleep view in DayBaseline with fictional nightly records and a sleep duration trend",
-    "daybaseline.sleepTitle": "Sleep duration and schedule",
-    "daybaseline.sleepBody": "Review bed and wake times, estimated sleep stages and duration trends over 7 or 30 days.",
+    "daybaseline.sleepAlt": "Sleep schedule and recovery trends using fictional records",
+    "daybaseline.sleepTitle": "Sleep timing and recovery",
+    "daybaseline.sleepBody": "Compare bedtime and wake time over 7 or 30 days. Recovery trends show recorded resting heart rate, HRV and sleep stages alongside a personal baseline when enough records exist.",
     "daybaseline.strengthZoom": "Expand image of strength trends",
     "daybaseline.strengthAlt": "Strength trends with exercise and date filters over fictional workouts",
     "daybaseline.strengthTitle": "Strength performance over time",
-    "daybaseline.strengthBody": "Use set history and personal bests to compare an exercise across sessions. Separate views show training volume and frequency.",
+    "daybaseline.strengthBody": "Use set history and personal bests to compare sessions for an exercise. Weekly activity shows minutes by sport and training days by muscle group.",
     "daybaseline.insightsZoom": "Expand image of the health advice panel",
     "daybaseline.insightsAlt": "Expanded Health advice panel with 1-, 7- and 30-day controls and evidence from fictional records",
     "daybaseline.insightsCaption": "Evidence for each suggestion",
-    "daybaseline.insightsCaptionBody": "Intake, weight, strength and sleep support the selected period. Training recommendations use the completed workout history and available recovery information.",
+    "daybaseline.insightsCaptionBody": "The overview highlights the suggested workout or recovery day, plus the next muscle in the rotation. Expand the evidence to check the records behind the advice.",
     "daybaseline.privacyTitle": "A local demo and optional private sync",
     "daybaseline.publicTitle": "Public browser demo",
     "daybaseline.publicBody": "The English demo starts with fictional meals, sleep, workouts and weigh-ins. You can try logging and reviewing trends without an account, and your edits are saved in the current browser.",
     "daybaseline.privateTitle": "Private deployment",
     "daybaseline.privateBody": "Supabase can sync records across devices signed in to the same account. Optional Muse automations can import Apple Health sleep summaries and nightly and weekly reports. A private connector can also log meals and workouts.",
-    "daybaseline.estimates": "Energy expenditure and wearable sleep stages are estimates. The app's suggestions are for daily habit tracking."
+    "daybaseline.estimates": "Energy expenditure and wearable sleep stages are estimates. The app's suggestions are for daily habit tracking.",
+    "daybaseline.nutritionAlt": "Daily calories and targets with a food-source breakdown from fictional logs",
+    "daybaseline.nutritionZoom": "Expand image of nutrition against daily targets",
+    "daybaseline.progressTitle": "Weekly energy and weight",
+    "daybaseline.progressAlt": "Aligned weekly charts for estimated calorie deficit and average weight using fictional records",
+    "daybaseline.progressBody": "Select a week to compare estimated energy balance and average weight on the same timeline and review the coverage behind each point.",
+    "daybaseline.progressZoom": "Expand image of weekly energy and weight",
+    "daybaseline.activityTitle": "Weekly activity mix",
+    "daybaseline.activityAlt": "Weekly time by workout type and training days by muscle group using fictional records",
+    "daybaseline.activityBody": "See weekly minutes for strength, basketball and other cardio, with training frequency by muscle group.",
+    "daybaseline.activityZoom": "Expand image of weekly activity mix"
   },
   "zh": {
     "a11y.skip": "跳至主要内容",
@@ -378,29 +424,39 @@
     "daybaseline.exerciseBody": "总览和训练页都能按种类和时长记录已完成的运动，有数据时可补充强度、速度或坡度。两个入口都能逐组记录，训练趋势集中在训练页。",
     "daybaseline.reviewTitle": "查看每日总览",
     "daybaseline.reviewBody": "查看今日剩余摄入预算、全天预计热量差、昨晚睡眠和下一项力量训练建议。可在日历回看历史记录。",
-    "daybaseline.nutritionTitle": "热量预算随记录更新",
-    "daybaseline.nutritionBody": "全天预计总消耗等于日常消耗加上已完成训练的额外消耗，再减去已记录摄入，得到预计缺口或盈余。近 7 天和 30 天的平均值显示覆盖率，并排除没有饮食记录的日期。已确认饮食记全的日期用于校准日消耗。",
+    "daybaseline.nutritionTitle": "营养摄入与每日目标",
+    "daybaseline.nutritionBody": "在同一张图中切换热量与三大营养素，查看近 7、30 或 90 天的变化。食物来源按记录频率、热量和蛋白质分别汇总。",
     "daybaseline.insightsTitle": "查看趋势与建议依据",
     "daybaseline.insights": "浏览器根据已有记录和目标，计算当天、近 7 天或近 30 天的建议。展开演示中的 Review the evidence 即可核对时间范围、记录覆盖情况和相关指标。",
-    "daybaseline.weight": "体重图同时显示每次测量值和 7 天滚动平均值，方便看清长期走势。",
+    "daybaseline.weight": "进度页按周对照估算热量缺口和平均体重，分别显示饮食与称重覆盖率。腰围和体脂率可选填，再按同一测量来源对照趋势。",
     "daybaseline.sleepZoom": "放大查看睡眠趋势截图",
-    "daybaseline.sleepAlt": "DayBaseline 睡眠页，展示虚构的夜间记录和睡眠时长趋势",
-    "daybaseline.sleepTitle": "睡眠时长与作息",
-    "daybaseline.sleepBody": "回顾入睡和起床时间、估算的睡眠阶段，以及近 7 天或 30 天的时长趋势。",
+    "daybaseline.sleepAlt": "用虚构数据展示入睡、起床和恢复趋势",
+    "daybaseline.sleepTitle": "睡眠作息与恢复",
+    "daybaseline.sleepBody": "对比近 7 天或 30 天的入睡和起床时间。恢复图显示有记录的静息心率、HRV 和睡眠阶段，数据充足时可与个人历史基线对照。",
     "daybaseline.strengthZoom": "放大查看力量趋势截图",
     "daybaseline.strengthAlt": "使用虚构训练记录的力量趋势，可以按动作和日期筛选",
     "daybaseline.strengthTitle": "力量训练表现",
-    "daybaseline.strengthBody": "按动作回看每组记录和个人最佳，对比不同训练日的表现。也可以单独查看训练量和频率。",
+    "daybaseline.strengthBody": "按动作查看逐组记录和个人最佳，比较各次训练。运动结构还会按周展示各类运动时长与各肌群的训练天数。",
     "daybaseline.insightsZoom": "放大查看建议依据截图",
     "daybaseline.insightsAlt": "展开的健康建议面板，展示 1 天、7 天和 30 天切换选项及虚构记录依据",
     "daybaseline.insightsCaption": "每条建议的记录依据",
-    "daybaseline.insightsCaptionBody": "按所选日期范围汇总摄入、体重、力量训练和睡眠。训练建议参考已完成的训练及目前可用的恢复数据。",
+    "daybaseline.insightsCaptionBody": "总览突出今日训练或恢复建议，并标明轮转中的下一肌群。可展开依据，核对建议用到的记录。",
     "daybaseline.privacyTitle": "本地演示与可选私有同步",
     "daybaseline.publicTitle": "公开浏览器演示",
     "daybaseline.publicBody": "英文演示预载虚构的饮食、睡眠、训练和体重记录。无需账号即可试用记录和趋势功能，编辑后的数据保存在当前浏览器。",
     "daybaseline.privateTitle": "私有部署",
     "daybaseline.privateBody": "私有部署可用 Supabase 在同账号的设备间同步记录。也可通过 Muse 自动导入 Apple Health 睡眠摘要、单晚分析和周报。私有连接器还可以辅助记录饮食和训练。",
-    "daybaseline.estimates": "热量消耗和穿戴设备采集的睡眠阶段均为估算。应用建议用于日常习惯记录。"
+    "daybaseline.estimates": "热量消耗和穿戴设备采集的睡眠阶段均为估算。应用建议用于日常习惯记录。",
+    "daybaseline.nutritionAlt": "用虚构饮食记录展示每日摄入、目标及食物来源",
+    "daybaseline.nutritionZoom": "放大查看营养摄入与每日目标截图",
+    "daybaseline.progressTitle": "每周缺口与体重",
+    "daybaseline.progressAlt": "用虚构记录展示共用时间轴的每周估算缺口与周均体重",
+    "daybaseline.progressBody": "选择一周即可同步查看估算热量差和周均体重，并核对两项数据各自的记录覆盖。",
+    "daybaseline.progressZoom": "放大查看每周缺口与体重截图",
+    "daybaseline.activityTitle": "每周运动结构",
+    "daybaseline.activityAlt": "用虚构记录展示每周分类运动时长和各肌群训练天数",
+    "daybaseline.activityBody": "按周查看力量训练、篮球及其他有氧的时长，并回顾各肌群的训练频率。",
+    "daybaseline.activityZoom": "放大查看每周运动结构截图"
   }
 }
 </script>
