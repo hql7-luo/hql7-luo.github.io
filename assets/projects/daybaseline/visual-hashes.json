@@ -1,92 +1,92 @@
 {
   "overview.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview showing the updated nutrition colors and sleep-stage bar.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview with the refined typography and existing sleep-stage and nutrition colors.",
     "size": [
       1440,
       960
     ],
-    "sha256": "407bc030cdb403d83b2c84c7e49e0870ab5228bb3be1474251e4467dad20466a",
-    "bytes": 79918
+    "sha256": "b9f4dd4deec85a2e8183b6a183406b27e50f0eb11342b65db802c495809a9d28",
+    "bytes": 77902
   },
   "overview-mobile.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview at the phone breakpoint.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview at 390 × 844.",
     "size": [
       390,
       844
     ],
-    "sha256": "c6b34092d57aeeaf32e14ba91d5590980979bd9eb545a3cd98719463200922d1",
-    "bytes": 38002
+    "sha256": "93d529d9f153638c49365cb0459c35deadb98002ef665b2ed80c7d030400fe6b",
+    "bytes": 36136
   },
   "nutrition.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Protein intake against daily targets, plus food-source rankings.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Protein intake and target lines, alongside expanded food sources.",
     "size": [
       1440,
       960
     ],
-    "sha256": "7b1fef10e54c7c9888d9a6eaf733fdf5f9d517193e6d5a024341b80a1ba42e9c",
-    "bytes": 68132
+    "sha256": "f3771c9224e499bf4b845de2d4e7713a4ca609e12cdf5507713a733fda3e70cd",
+    "bytes": 50024
   },
   "sleep.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Nightly stage markers and the deep-sleep recovery trend.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Nightly stage colors and the deep-sleep recovery trend.",
     "size": [
       1440,
       960
     ],
-    "sha256": "1e5a42e43237b17413871f5eceb8102f19e88cab1138bb290e3273dc22d6ed1d",
-    "bytes": 66000
+    "sha256": "ce6b58d127f3e2cd4b1525b08fb8f74fdea451521a5bc7ae9098bb2515047531",
+    "bytes": 44576
   },
   "progress.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Weekly estimated deficit and weight on the same calendar.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Estimated calorie deficits and weekly average weight.",
     "size": [
       1440,
       960
     ],
-    "sha256": "b7c72c672c750f8558f720bf16769de43de2b6db64851ee9fb0889825832e5f9",
-    "bytes": 59274
+    "sha256": "4d3ba52cf58ecec93768672d9690edcabae20330b747614d86c8e647457e5c83",
+    "bytes": 46528
   },
   "strength.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · 90-day strength trend with comparison to the previous matching session.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Strength trend controls and previous-session comparison.",
     "size": [
       1440,
       960
     ],
-    "sha256": "d81dd787d5ce8a3eb799e9214ebfa11437fa3122a30363afb2f692c4c8fc3f6a",
-    "bytes": 37560
+    "sha256": "1aca0cfbca90c758629cac60fe5b68af40c251b3aac90f719e10216e3a9fabc2",
+    "bytes": 33426
   },
   "activity.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Default By day chart on a previous demo week, showing strength, basketball and other cardio.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily stacked workout durations in the preceding week.",
     "size": [
       1440,
       960
     ],
-    "sha256": "cf9ec7f63e044e35eeaf530f36a388345a707fa968dd065d59fde1d5365e3d8b",
-    "bytes": 58974
+    "sha256": "fc094f6e0a2b17f57c7bd68a7307dc124e2369e0af04581098e19e6b186a1a74",
+    "bytes": 51030
   },
   "insights.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Training recommendation and expanded daily health evidence.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Training recommendation and expanded health evidence.",
     "size": [
       1440,
       960
     ],
-    "sha256": "2eb0f99d5d0a145599207cf9e49056c72740b0771c724a0186cc1dc90c495af4",
-    "bytes": 75308
+    "sha256": "9128e04b6f9d8312c7bdaedbf569fc924c9390b43d47e8a7f738f23f730bfd87",
+    "bytes": 74412
   },
   "card.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview used for the project card.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Refreshed daily overview project cover.",
     "size": [
       1440,
       960
     ],
-    "sha256": "407bc030cdb403d83b2c84c7e49e0870ab5228bb3be1474251e4467dad20466a",
-    "bytes": 79918
+    "sha256": "b9f4dd4deec85a2e8183b6a183406b27e50f0eb11342b65db802c495809a9d28",
+    "bytes": 77902
   },
   "social-preview.png": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Share card with the updated daily overview.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Existing share-card layout with the refreshed demo inset.",
     "size": [
       1200,
       630
     ],
-    "sha256": "3d74982562d20cbe45c6c39df3a57e675b367ad007f44257420044a84ac4add0",
-    "bytes": 161970
+    "sha256": "25137e4a8dcf76ed0936759a7bde8b04e341af12dbce78be61cf0255c39bcee1",
+    "bytes": 155263
   }
 }
