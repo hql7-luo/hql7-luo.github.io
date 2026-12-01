@@ -1,18 +1,18 @@
 # DayBaseline image sources
 
-These images show fictional records in the [English DayBaseline demo](https://hql7-luo.github.io/demos/daybaseline/) from [public source](https://github.com/hql7-luo/daybaseline). The offline HTML was generated with `npm run build:demo`. Its SHA-256 is `ccd4077617af796d7a1c26bd9601acf02c29cf5fd5bcb725c6f920f9eb8f443d`.
+These images show built-in fictional records in the [English DayBaseline demo](https://hql7-luo.github.io/demos/daybaseline/). The captures used a clean copy of the deployed build (Pages commit `7f4dc07`, [app source `68fca33`](https://github.com/hql7-luo/daybaseline/commit/68fca33)). Its SHA-256 is `a54a8d6d98c8d5554e1d8caf31b9af1209ca39e4f7d7b425799452c9d27edf65`.
 
-Desktop and phone captures were checked at 1440 × 960 and 390 × 844. Some images crop the relevant panel for readability.
+Desktop and phone views were captured at 1440 × 960 and 390 × 844. Crops highlight the relevant panels without altering the displayed values.
 
-- `overview.webp` · Daily overview with suggested workout, the next muscle in the rotation, nutrition and sleep.
+- `overview.webp` · Daily overview showing the updated nutrition colors and sleep-stage bar.
 - `overview-mobile.webp` · Daily overview at the phone breakpoint.
-- `nutrition.webp` · Daily intake and goal trend with food-source rankings.
-- `sleep.webp` · Sleep timing around midnight and a resting-heart-rate trend with a personal baseline.
-- `progress.webp` · Weekly average estimated deficit and weight with a shared date selection.
-- `strength.webp` · Training Log showing the existing 90-day strength chart.
-- `activity.webp` · Weekly duration by activity with training frequency by muscle group.
+- `nutrition.webp` · Protein intake against daily targets, plus food-source rankings.
+- `sleep.webp` · Nightly stage markers and the deep-sleep recovery trend.
+- `progress.webp` · Weekly estimated deficit and weight on the same calendar.
+- `strength.webp` · 90-day strength trend with comparison to the previous matching session.
+- `activity.webp` · Default By day chart on a previous demo week, showing strength, basketball and other cardio.
 - `insights.webp` · Training recommendation and expanded daily health evidence.
 - `card.webp` · Daily overview used for the project card.
-- `social-preview.png` · Share card incorporating the current overview capture.
+- `social-preview.png` · Share card with the updated daily overview.
 
 `visual-hashes.json` records the dimensions, SHA-256 and file size for every image.
