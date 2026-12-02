@@ -88,5 +88,14 @@
     ],
     "sha256": "25137e4a8dcf76ed0936759a7bde8b04e341af12dbce78be61cf0255c39bcee1",
     "bytes": 155263
+  },
+  "calendar.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Monthly sleep duration in the health calendar, in dark mode.",
+    "size": [
+      1440,
+      960
+    ],
+    "sha256": "1077018282b2ef88d2ee42b5110f5a74f610671c5f08bf59c3712d5c6489b4e1",
+    "bytes": 34138
   }
 }
