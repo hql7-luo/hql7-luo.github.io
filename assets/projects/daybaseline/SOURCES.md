@@ -18,4 +18,8 @@ The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail 
 - `card.webp` · Refreshed daily overview project cover.
 - `social-preview.png` · Existing share-card layout with the refreshed demo inset.
 
+- `personal-plan.webp` · Suggested workouts in the current English demo, using fictional data.
+- `personal-meals.webp` · Meal shortcuts in the current English demo, using fictional data.
+- `personal-events.webp` · Health events in the current English demo, using fictional data.
+
 `visual-hashes.json` records the dimensions, SHA-256 and file size of each image.
