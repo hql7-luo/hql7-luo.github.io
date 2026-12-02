@@ -115,5 +115,32 @@
     ],
     "sha256": "a11a0ed43cadf201145a0abeb3ee6ee4bff19d26ce202776702b52f338703cd7",
     "bytes": 20776
+  },
+  "personal-plan.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Suggested workouts using fictional data.",
+    "size": [
+      1228,
+      285
+    ],
+    "sha256": "802f702abcce23c52e93041aa8ba0a394a7366fb725c4c5d09ea66f06e10d43c",
+    "bytes": 13016
+  },
+  "personal-meals.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Meal shortcuts using fictional data.",
+    "size": [
+      1228,
+      498
+    ],
+    "sha256": "fe1c04d30faef7cec8dd92aec9373060faeaff5ea1baf9db10e28f45de4e3d87",
+    "bytes": 20146
+  },
+  "personal-events.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Health events using fictional data.",
+    "size": [
+      623,
+      204
+    ],
+    "sha256": "c12b1122c8fadef7743ad6f23611ad557caff15ee2fe6faac763c94f67c3464e",
+    "bytes": 6704
   }
 }
