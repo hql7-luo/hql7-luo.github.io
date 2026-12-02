@@ -123,11 +123,11 @@
           <ol class="pj-steps">
             <li>
               <h3 data-i18n="daybaseline.logTitle">Record a meal</h3>
-              <p data-i18n="daybaseline.logBody">Describe a meal or enter it by hand. Review the foods, portions and nutrition before saving.</p>
+              <p data-i18n="daybaseline.logBody">Describe a meal offline, copy a past meal, or use a saved combination. Review portions and nutrition before saving.</p>
             </li>
             <li>
               <h3 data-i18n="daybaseline.exerciseTitle">Log training and weight</h3>
-              <p data-i18n="daybaseline.exerciseBody">Log a completed workout from Overview or Training. Add intensity, pace, or incline when available. Use either entry to log individual sets, then review strength trends in Training.</p>
+              <p data-i18n="daybaseline.exerciseBody">Open a suggested plan or start a workout from Overview or Training. Adjust sets, load and reps, then save a completed session. Review strength trends in Training.</p>
             </li>
             <li>
               <h3 data-i18n="daybaseline.reviewTitle">Review the dashboard</h3>
@@ -245,6 +245,42 @@
                 <p data-i18n="daybaseline.walkingBody">Eligible steps automatically update estimated burn and intake budget. The estimate reserves ordinary movement and excludes days with overlapping workouts.</p>
               </figcaption>
             </figure>
+            <figure class="pj-fig">
+              <div class="pj-fig-frame">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand suggested workouts screenshot" data-i18n="daybaseline.personalPlanZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/personal-plan.webp" width="1228" height="285" loading="lazy" decoding="async" alt="Suggested workouts in the DayBaseline English demo, using fictional data" data-i18n="daybaseline.personalPlanAlt" data-i18n-attr="alt">
+                  <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
+                </button>
+              </div>
+              <figcaption>
+                <h3 data-i18n="daybaseline.personalPlanTitle">Suggested workouts</h3>
+                <p data-i18n="daybaseline.personalPlanBody">Use comparable sets, saved templates and recovery to open an editable strength draft.</p>
+              </figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <div class="pj-fig-frame">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand meal shortcuts screenshot" data-i18n="daybaseline.personalMealsZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/personal-meals.webp" width="1228" height="498" loading="lazy" decoding="async" alt="Meal shortcuts in the DayBaseline English demo, using fictional data" data-i18n="daybaseline.personalMealsAlt" data-i18n-attr="alt">
+                  <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
+                </button>
+              </div>
+              <figcaption>
+                <h3 data-i18n="daybaseline.personalMealsTitle">Meal shortcuts</h3>
+                <p data-i18n="daybaseline.personalMealsBody">Copy a previous meal or open a saved combination. Review and adjust portions before logging.</p>
+              </figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <div class="pj-fig-frame">
+                <button class="pj-zoom" type="button" data-zoom aria-label="Expand health events screenshot" data-i18n="daybaseline.personalEventsZoom" data-i18n-attr="aria-label">
+                  <img src="../assets/projects/daybaseline/personal-events.webp" width="623" height="204" loading="lazy" decoding="async" alt="Health events in the DayBaseline English demo, using fictional data" data-i18n="daybaseline.personalEventsAlt" data-i18n-attr="alt">
+                  <span class="pj-zoom-hint" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M6 2H2v4M10 2h4v4M6 14H2v-4M10 14h4v-4" stroke="currentColor" stroke-width="1.5"/></svg><span data-i18n="case.zoom">Expand image</span></span>
+                </button>
+              </div>
+              <figcaption>
+                <h3 data-i18n="daybaseline.personalEventsTitle">Health events</h3>
+                <p data-i18n="daybaseline.personalEventsBody">Mark single-day or multi-day events as date context for sleep, weight and training trends.</p>
+              </figcaption>
+            </figure>
             <figure class="pj-fig pj-fig-lead">
               <div class="pj-fig-frame">
                 <button class="pj-zoom" type="button" data-zoom aria-label="Expand image of the health advice panel" data-i18n="daybaseline.insightsZoom" data-i18n-attr="aria-label">
@@ -355,9 +391,9 @@
     "daybaseline.background": "When food, sleep, workouts and weigh-ins live in separate logs, a weekly review takes several lookups. DayBaseline aligns them by date so I can see what I recorded on a given day as I look through the week.",
     "daybaseline.workflowTitle": "From daily logs to a weekly check-in",
     "daybaseline.logTitle": "Record a meal",
-    "daybaseline.logBody": "Describe a meal or enter it by hand. Review the foods, portions and nutrition before saving.",
+    "daybaseline.logBody": "Describe a meal offline, copy a past meal, or use a saved combination. Review portions and nutrition before saving.",
     "daybaseline.exerciseTitle": "Log training and weight",
-    "daybaseline.exerciseBody": "Log a completed workout from Overview or Training. Add intensity, pace, or incline when available. Use either entry to log individual sets, then review strength trends in Training.",
+    "daybaseline.exerciseBody": "Open a suggested plan or start a workout from Overview or Training. Adjust sets, load and reps, then save a completed session. Review strength trends in Training.",
     "daybaseline.reviewTitle": "Review the dashboard",
     "daybaseline.reviewBody": "Check how much of today's nutrition budget remains, the projected calorie balance, and last night's sleep. Review the next strength workout or open the calendar to revisit earlier days.",
     "daybaseline.budgetTitle": "A calorie budget that updates with your log",
@@ -395,6 +431,18 @@
     "daybaseline.stepsBody": "The seven-day step view shows exact daily counts. The chart distinguishes partial days, recorded zeros and missing dates. The private deployment imports Apple Health totals through Muse.",
     "daybaseline.stepsAlt": "Seven-day step chart in dark mode with fictional records",
     "daybaseline.stepsZoom": "Expand image of the daily steps chart",
+    "daybaseline.personalPlanTitle": "Suggested workouts",
+    "daybaseline.personalPlanBody": "Use comparable sets, saved templates and recovery to open an editable strength draft.",
+    "daybaseline.personalPlanAlt": "Suggested workouts in the DayBaseline English demo, using fictional data",
+    "daybaseline.personalPlanZoom": "Expand suggested workouts screenshot",
+    "daybaseline.personalMealsTitle": "Meal shortcuts",
+    "daybaseline.personalMealsBody": "Copy a previous meal or open a saved combination. Review and adjust portions before logging.",
+    "daybaseline.personalMealsAlt": "Meal shortcuts in the DayBaseline English demo, using fictional data",
+    "daybaseline.personalMealsZoom": "Expand meal shortcuts screenshot",
+    "daybaseline.personalEventsTitle": "Health events",
+    "daybaseline.personalEventsBody": "Mark single-day or multi-day events as date context for sleep, weight and training trends.",
+    "daybaseline.personalEventsAlt": "Health events in the DayBaseline English demo, using fictional data",
+    "daybaseline.personalEventsZoom": "Expand health events screenshot",
     "daybaseline.walkingTitle": "Walking and daily burn",
     "daybaseline.walkingBody": "Eligible steps automatically update estimated burn and intake budget. The estimate reserves ordinary movement and excludes days with overlapping workouts.",
     "daybaseline.walkingAlt": "Training and energy card with fictional daily steps and estimated walking burn",
@@ -471,7 +519,7 @@
     "daybaseline.logTitle": "记一餐",
     "daybaseline.logBody": "用一句话描述一餐，也可以手动输入。保存前核对食物、份量和营养数值。",
     "daybaseline.exerciseTitle": "记训练和体重",
-    "daybaseline.exerciseBody": "总览和训练页都能按种类和时长记录已完成的运动，有数据时可补充强度、速度或坡度。两个入口都能逐组记录，训练趋势集中在训练页。",
+    "daybaseline.exerciseBody": "可在训练页打开建议计划，也可从总览或训练页开始记录。调整重量、组数与次数，完成后再保存。力量趋势集中在训练页。",
     "daybaseline.reviewTitle": "查看每日总览",
     "daybaseline.reviewBody": "查看今日剩余摄入预算、全天预计热量差、昨晚睡眠和下一项力量训练建议。可在日历回看历史记录。",
     "daybaseline.budgetTitle": "随记录更新的热量预算",
@@ -509,6 +557,18 @@
     "daybaseline.stepsBody": "七天视图在柱子上标出每日步数，图表区分部分日、明确的零步数和缺失记录。私人版可通过 Muse 同步 Apple 健康日汇总。",
     "daybaseline.stepsAlt": "深色模式下的 7 天步数图，使用虚构数据",
     "daybaseline.stepsZoom": "放大每日步数图",
+    "daybaseline.personalPlanTitle": "建议训练计划",
+    "daybaseline.personalPlanBody": "根据可比训练、常用模板和恢复状态打开可编辑草稿。",
+    "daybaseline.personalPlanAlt": "建议训练计划，使用英文演示的虚构数据",
+    "daybaseline.personalPlanZoom": "放大建议训练计划截图",
+    "daybaseline.personalMealsTitle": "快捷餐食",
+    "daybaseline.personalMealsBody": "复制历史餐食，或打开常用组合，调整份量并确认后再记录。",
+    "daybaseline.personalMealsAlt": "快捷餐食，使用英文演示的虚构数据",
+    "daybaseline.personalMealsZoom": "放大快捷餐食截图",
+    "daybaseline.personalEventsTitle": "健康事件",
+    "daybaseline.personalEventsBody": "记录单日或多日健康事件，为睡眠、体重和训练趋势提供日期背景。",
+    "daybaseline.personalEventsAlt": "健康事件，使用英文演示的虚构数据",
+    "daybaseline.personalEventsZoom": "放大健康事件截图",
     "daybaseline.walkingTitle": "步行与每日消耗",
     "daybaseline.walkingBody": "符合条件的步数会自动更新预计总消耗和摄入预算。计算为基础活动预留步数，可能与已记录运动重叠的日期不计入额外步行消耗。",
     "daybaseline.walkingAlt": "训练与消耗卡片，使用虚构步数展示额外步行消耗估算",
