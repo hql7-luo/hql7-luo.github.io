@@ -90,21 +90,21 @@
     "bytes": 155263
   },
   "calendar.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Monthly sleep duration in the health calendar, in dark mode.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Monthly training calendar with fictional workout labels and all five metric tabs.",
     "size": [
       1440,
       960
     ],
-    "sha256": "1077018282b2ef88d2ee42b5110f5a74f610671c5f08bf59c3712d5c6489b4e1",
-    "bytes": 34138
+    "sha256": "7b8cb3ce16621fb9f0772accd9df3f6a711b369cf49c39aa6a4f7afd819a9d29",
+    "bytes": 40848
   },
   "steps.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Seven-day step trend with fictional records.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.",
     "size": [
       1208,
-      440
+      454
     ],
-    "sha256": "590cf0e8af6edf25e6edabb1045e01932b3e480d2467bec7488fdd6fa22e1519",
-    "bytes": 16886
+    "sha256": "3f6b4793ce26e3d9085360a2eebf61c3bc16af69b164bbadbd3a075fab2efe23",
+    "bytes": 21124
   }
 }
