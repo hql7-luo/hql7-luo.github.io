@@ -1,6 +1,6 @@
 # DayBaseline image sources
 
-These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The latest capture is bundled with demo HTML SHA-256 `35870f2b5bc4a7fd88b8a3333606f5e2d4a6760f074745839076dd4495e1d26d`. The overview and earlier captures come from the previous visual update.
+These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The latest capture is bundled with demo HTML SHA-256 `823bc622fcf4f6b7ad094ca639288335b6d6f581c114346a45b8f730ae34f9b3`. The overview and earlier captures come from the previous visual update.
 
 The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail crops keep the displayed measurements intact.
 
@@ -13,6 +13,7 @@ The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail 
 - `activity.webp` · Daily stacked workout durations in the preceding week.
 - `insights.webp` · Training recommendation and expanded health evidence.
 - `calendar.webp` · Monthly sleep duration in dark mode, with four health metrics and missing dates visible.
+- `steps.webp` · Seven-day step chart with an explicit zero and a partial day, cropped from the Training page.
 - `card.webp` · Refreshed daily overview project cover.
 - `social-preview.png` · Existing share-card layout with the refreshed demo inset.
 
