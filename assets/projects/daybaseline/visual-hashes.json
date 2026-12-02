@@ -106,5 +106,14 @@
     ],
     "sha256": "3f6b4793ce26e3d9085360a2eebf61c3bc16af69b164bbadbd3a075fab2efe23",
     "bytes": 21124
+  },
+  "walking-energy.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview walking energy from a fictional Apple Health snapshot.",
+    "size": [
+      558,
+      366
+    ],
+    "sha256": "a11a0ed43cadf201145a0abeb3ee6ee4bff19d26ce202776702b52f338703cd7",
+    "bytes": 20776
   }
 }

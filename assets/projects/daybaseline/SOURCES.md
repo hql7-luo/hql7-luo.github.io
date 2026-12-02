@@ -1,6 +1,6 @@
 # DayBaseline image sources
 
-These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The latest capture is bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview and earlier captures come from the previous visual update.
+These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The calendar and step chart captures were bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview and earlier captures come from the previous visual update.
 
 The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail crops keep the displayed measurements intact.
 
@@ -14,6 +14,7 @@ The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail 
 - `insights.webp` · Training recommendation and expanded health evidence.
 - `calendar.webp` · Monthly training calendar with fictional workout labels and all five metric tabs.
 - `steps.webp` · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.
+- `walking-energy.webp` · Walking energy in the existing training card using fictional steps. Demo HTML SHA-256 `a5f8225dc28d2d56b06c3a9e7cb3800af9bede79b780b9d4c6e3835a4fda7024`.
 - `card.webp` · Refreshed daily overview project cover.
 - `social-preview.png` · Existing share-card layout with the refreshed demo inset.
 
