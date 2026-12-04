@@ -1435,6 +1435,16 @@ html[data-theme="dark"] .calendar-page {
 .sleep-segment-fields input { max-width: 100%; }
 .sleep-stack [data-stage="additional"], .sleep-plot-readout [data-stage="additional"] { background: var(--accent); }
 
+.energy-breakdown .training-volume-list > div {
+  display: grid;
+  grid-template-columns: minmax(4rem, .27fr) minmax(0, 1fr);
+  gap: .25rem .6rem;
+  min-width: 0;
+  padding-block: .4rem;
+}
+.training-volume-list dt { grid-row: 1 / span 6; font-weight: 650; }
+.energy-breakdown .training-volume-list dd { grid-column: 2; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+
 /* Keep workout types and measurement fields easy to use in the narrow dialog. */
 .workout-kind-choices {
   display: grid;
