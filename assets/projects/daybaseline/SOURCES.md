@@ -6,11 +6,11 @@ The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail 
 
 - `overview.webp` · Daily overview with the refined typography and existing sleep-stage and nutrition colors.
 - `overview-mobile.webp` · Daily overview at 390 × 844.
-- `nutrition.webp` · Calorie and protein intake trends with daily targets, coverage and the Flexible Meal legend. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
+- `nutrition.webp` · Synchronized calorie and protein trends with daily targets, coverage, and a Flexible Meal marker using fictional records. Demo HTML SHA-256 `c9e706519ac07538ccdbf854780b841a9ee9d74d97e5e31e704fcc627343a07d`.
 - `sleep.webp` · English demo with a fictional 25-minute nap, the main sleep and daily total, and the stacked trend. Demo HTML SHA-256 `7d902dd13ae57a638faa5735af7028da935fdcdb6189c29cdffca716dfe2cd45`.
 - `progress.webp` · Estimated calorie deficits and weekly average weight.
 - `strength.webp` · Strength trend controls and previous-session comparison.
-- `activity.webp` · Daily stacked workout durations in the preceding week.
+- `activity.webp` · Stacked workout durations with a muscle-group breakdown and the main-strength weekly target using fictional records. Demo HTML SHA-256 `c9e706519ac07538ccdbf854780b841a9ee9d74d97e5e31e704fcc627343a07d`.
 - `insights.webp` · Training recommendation and expanded health evidence.
 - `calendar.webp` · Monthly Health Calendar and its linked daily calorie balance with gaps and completeness markers. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
 - `steps.webp` · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.

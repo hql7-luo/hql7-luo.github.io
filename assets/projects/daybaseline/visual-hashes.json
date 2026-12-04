@@ -18,13 +18,13 @@
     "bytes": 36136
   },
   "nutrition.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Calorie and protein intake trends with daily targets, coverage and the Flexible Meal legend.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Synchronized calorie and protein trends with daily targets, coverage, and a Flexible Meal marker using fictional records.",
     "size": [
-      1440,
-      960
+      996,
+      1088
     ],
-    "sha256": "4699fcd263cf907c04531d9debc714fd0c1b89063bc781f00ed22ca91a5ea24d",
-    "bytes": 34932
+    "sha256": "13b1c38b73231dc4383e266ff9b050b36854b99da6fea1f92712fe3a1ae88b8f",
+    "bytes": 55998
   },
   "sleep.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/#sleep · Fictional main sleep, nap and daily total with the stacked sleep trend.",
@@ -54,13 +54,13 @@
     "bytes": 33426
   },
   "activity.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily stacked workout durations in the preceding week.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#training · Stacked workout durations with a muscle-group breakdown and the main-strength weekly target using fictional records.",
     "size": [
-      1440,
-      960
+      534,
+      836
     ],
-    "sha256": "fc094f6e0a2b17f57c7bd68a7307dc124e2369e0af04581098e19e6b186a1a74",
-    "bytes": 51030
+    "sha256": "2960ab1e373ee08d8a63ea68c0a2f68406d8ebf2795a44d780c6f231f667e5e3",
+    "bytes": 36704
   },
   "insights.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Training recommendation and expanded health evidence.",
