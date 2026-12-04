@@ -1,18 +1,18 @@
 # DayBaseline image sources
 
-These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The calendar and step chart captures were bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview and earlier captures come from the previous visual update.
+These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The step chart capture was bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview and earlier captures come from the previous visual update.
 
 The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail crops keep the displayed measurements intact.
 
 - `overview.webp` · Daily overview with the refined typography and existing sleep-stage and nutrition colors.
 - `overview-mobile.webp` · Daily overview at 390 × 844.
-- `nutrition.webp` · Food month calendar with total intake, meal summaries, and completeness; missing days stay empty. Demo HTML SHA-256 `d1b9febfde1d5ea306d3f0692c0b4c133fe6a32f8ed85ab52395e977f4d4a020`.
+- `nutrition.webp` · Calorie and protein intake trends with daily targets, coverage and the Flexible Meal legend. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
 - `sleep.webp` · Personal sleep findings and the stacked stages, awake time, goal line, and missing night. Demo HTML SHA-256 `d1b9febfde1d5ea306d3f0692c0b4c133fe6a32f8ed85ab52395e977f4d4a020`.
 - `progress.webp` · Estimated calorie deficits and weekly average weight.
 - `strength.webp` · Strength trend controls and previous-session comparison.
 - `activity.webp` · Daily stacked workout durations in the preceding week.
 - `insights.webp` · Training recommendation and expanded health evidence.
-- `calendar.webp` · Monthly training calendar with fictional workout labels and all five metric tabs.
+- `calendar.webp` · Monthly Health Calendar and its linked daily calorie balance with gaps and completeness markers. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
 - `steps.webp` · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.
 - `walking-energy.webp` · Walking energy in the existing training card using fictional steps. Demo HTML SHA-256 `a5f8225dc28d2d56b06c3a9e7cb3800af9bede79b780b9d4c6e3835a4fda7024`.
 - `card.webp` · Refreshed daily overview project cover.
