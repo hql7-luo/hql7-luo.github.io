@@ -6,8 +6,8 @@ The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail 
 
 - `overview.webp` · Daily overview with the refined typography and existing sleep-stage and nutrition colors.
 - `overview-mobile.webp` · Daily overview at 390 × 844.
-- `nutrition.webp` · Protein intake and target lines, alongside expanded food sources.
-- `sleep.webp` · Nightly stage colors and the deep-sleep recovery trend.
+- `nutrition.webp` · Food month calendar with total intake, meal summaries, and completeness; missing days stay empty. Demo HTML SHA-256 `d1b9febfde1d5ea306d3f0692c0b4c133fe6a32f8ed85ab52395e977f4d4a020`.
+- `sleep.webp` · Personal sleep findings and the stacked stages, awake time, goal line, and missing night. Demo HTML SHA-256 `d1b9febfde1d5ea306d3f0692c0b4c133fe6a32f8ed85ab52395e977f4d4a020`.
 - `progress.webp` · Estimated calorie deficits and weekly average weight.
 - `strength.webp` · Strength trend controls and previous-session comparison.
 - `activity.webp` · Daily stacked workout durations in the preceding week.
