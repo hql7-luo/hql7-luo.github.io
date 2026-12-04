@@ -18,22 +18,22 @@
     "bytes": 36136
   },
   "nutrition.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Protein intake and target lines, alongside expanded food sources.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Food month calendar with total intake, meal summaries, and completeness; missing days stay empty.",
     "size": [
       1440,
       960
     ],
-    "sha256": "f3771c9224e499bf4b845de2d4e7713a4ca609e12cdf5507713a733fda3e70cd",
-    "bytes": 50024
+    "sha256": "3bb50515b075484c6eaaa5b7e2fe0c4ddc1fab9eda80c94722fd01416e57c296",
+    "bytes": 41658
   },
   "sleep.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Nightly stage colors and the deep-sleep recovery trend.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Personal sleep findings and the stacked stages, awake time, goal line, and missing night.",
     "size": [
       1440,
       960
     ],
-    "sha256": "ce6b58d127f3e2cd4b1525b08fb8f74fdea451521a5bc7ae9098bb2515047531",
-    "bytes": 44576
+    "sha256": "730129862502faa3e4437091816258342dcf9fd03e7f7e5dcc575ba3991e1fd1",
+    "bytes": 49250
   },
   "progress.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Estimated calorie deficits and weekly average weight.",
