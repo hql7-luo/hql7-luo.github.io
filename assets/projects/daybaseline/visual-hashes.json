@@ -18,13 +18,13 @@
     "bytes": 36136
   },
   "nutrition.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Food month calendar with total intake, meal summaries, and completeness; missing days stay empty.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Calorie and protein intake trends with daily targets, coverage and the Flexible Meal legend.",
     "size": [
       1440,
       960
     ],
-    "sha256": "3bb50515b075484c6eaaa5b7e2fe0c4ddc1fab9eda80c94722fd01416e57c296",
-    "bytes": 41658
+    "sha256": "4699fcd263cf907c04531d9debc714fd0c1b89063bc781f00ed22ca91a5ea24d",
+    "bytes": 34932
   },
   "sleep.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Personal sleep findings and the stacked stages, awake time, goal line, and missing night.",
@@ -90,13 +90,13 @@
     "bytes": 155263
   },
   "calendar.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Monthly training calendar with fictional workout labels and all five metric tabs.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Monthly Health Calendar and its linked daily calorie balance with gaps and completeness markers.",
     "size": [
       1440,
       960
     ],
-    "sha256": "7b8cb3ce16621fb9f0772accd9df3f6a711b369cf49c39aa6a4f7afd819a9d29",
-    "bytes": 40848
+    "sha256": "46e74bac4287673c1b7a1e2828ae534f8956cd3835f26fb17b0dea9c3fbf2d4c",
+    "bytes": 39466
   },
   "steps.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.",
