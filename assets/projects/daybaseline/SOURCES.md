@@ -7,7 +7,7 @@ The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail 
 - `overview.webp` · Daily overview with the refined typography and existing sleep-stage and nutrition colors.
 - `overview-mobile.webp` · Daily overview at 390 × 844.
 - `nutrition.webp` · Calorie and protein intake trends with daily targets, coverage and the Flexible Meal legend. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
-- `sleep.webp` · Personal sleep findings and the stacked stages, awake time, goal line, and missing night. Demo HTML SHA-256 `d1b9febfde1d5ea306d3f0692c0b4c133fe6a32f8ed85ab52395e977f4d4a020`.
+- `sleep.webp` · English demo with a fictional 25-minute nap, the main sleep and daily total, and the stacked trend. Demo HTML SHA-256 `7d902dd13ae57a638faa5735af7028da935fdcdb6189c29cdffca716dfe2cd45`.
 - `progress.webp` · Estimated calorie deficits and weekly average weight.
 - `strength.webp` · Strength trend controls and previous-session comparison.
 - `activity.webp` · Daily stacked workout durations in the preceding week.

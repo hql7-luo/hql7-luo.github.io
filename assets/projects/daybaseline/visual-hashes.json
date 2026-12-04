@@ -27,13 +27,13 @@
     "bytes": 34932
   },
   "sleep.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Personal sleep findings and the stacked stages, awake time, goal line, and missing night.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#sleep · Fictional main sleep, nap and daily total with the stacked sleep trend.",
     "size": [
-      1440,
-      960
+      1262,
+      1200
     ],
-    "sha256": "730129862502faa3e4437091816258342dcf9fd03e7f7e5dcc575ba3991e1fd1",
-    "bytes": 49250
+    "sha256": "906f01917084edeaa743b7245aaba19f2bbd1f19bf0ff371f181dedfe7318d71",
+    "bytes": 69704
   },
   "progress.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Estimated calorie deficits and weekly average weight.",
