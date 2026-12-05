@@ -1,21 +1,21 @@
 {
   "overview.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview with the updated hierarchy, nutrition status, and separate sleep colors. Fictional demo data.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Desktop daily overview with the average calorie deficit and expanded protein sources. Fictional demo data.",
     "size": [
       1265,
       960
     ],
-    "sha256": "8a59d3ade9975fb922d487e7469668744b2427448381bb9eead518ee3b9aaa42",
-    "bytes": 72796
+    "sha256": "769c806d335f8e248307de4ebebac9ffc9db662228447fc84caac790f2c72251",
+    "bytes": 58560
   },
   "overview-mobile.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Narrow mobile viewport in dark mode with the daily nutrition card and navigation. Fictional demo data.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Mobile daily overview in dark mode with the single-line calorie deficit and collapsed macro sources. Fictional demo data.",
     "size": [
       375,
       812
     ],
-    "sha256": "50067df2a04b67f5ab07dcb99b01940d7a687168d170fae62c1de79b4f5e3c93",
-    "bytes": 29808
+    "sha256": "14351749d5cdfa8075f88e0b3427c5d2c8351b71f6ca3dd80707750e0a5251c3",
+    "bytes": 33148
   },
   "nutrition.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Thirty-day calorie and protein charts with recorded gaps, goals, and Flexible Meal markers. Fictional demo data.",

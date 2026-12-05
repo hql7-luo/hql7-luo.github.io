@@ -1,11 +1,11 @@
 # DayBaseline image sources
 
-These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The step chart capture was bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview and earlier captures come from the previous visual update.
+These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The step chart capture was bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview captures use the nutrition overview from demo revision `a5039c7`.
 
-The desktop cover uses 1440 × 960 and the mobile cover uses 390 × 844. Detail crops keep the displayed measurements intact.
+The desktop overview image uses 1265 × 960 and the mobile overview image uses 375 × 812. Detail crops keep the displayed measurements intact.
 
-- `overview.webp` · Daily overview with the updated hierarchy, nutrition status, and separate sleep colors. Fictional data from demo revision `f5669fe`.
-- `overview-mobile.webp` · Narrow mobile viewport in dark mode with the daily nutrition card and navigation. Fictional data from demo revision `f5669fe`.
+- `overview.webp` · Desktop daily overview with the average calorie deficit and expanded protein sources.
+- `overview-mobile.webp` · Mobile overview in dark mode with the single-line calorie deficit and collapsed macro sources.
 - `nutrition.webp` · Thirty-day calorie and protein charts with recorded gaps, goals, and Flexible Meal markers. Fictional data from demo revision `4a6b35d`.
 - `sleep.webp` · Seven-day sleep stage chart showing the sleep goal, an unrecorded night, and an additional sleep session. Fictional data from demo revision `4a6b35d`.
 - `progress.webp` · Ninety-day calorie deficit and weight plots with coverage and a deficit and surplus legend. Fictional data from demo revision `4a6b35d`.
