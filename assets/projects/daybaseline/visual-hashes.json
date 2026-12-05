@@ -1,48 +1,48 @@
 {
   "overview.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview with the refined typography and existing sleep-stage and nutrition colors.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview with the updated hierarchy, nutrition status, and separate sleep colors. Fictional demo data.",
     "size": [
-      1440,
+      1265,
       960
     ],
-    "sha256": "b9f4dd4deec85a2e8183b6a183406b27e50f0eb11342b65db802c495809a9d28",
-    "bytes": 77902
+    "sha256": "8a59d3ade9975fb922d487e7469668744b2427448381bb9eead518ee3b9aaa42",
+    "bytes": 72796
   },
   "overview-mobile.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview at 390 × 844.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Narrow mobile viewport in dark mode with the daily nutrition card and navigation. Fictional demo data.",
     "size": [
-      390,
-      844
+      375,
+      812
     ],
-    "sha256": "93d529d9f153638c49365cb0459c35deadb98002ef665b2ed80c7d030400fe6b",
-    "bytes": 36136
+    "sha256": "50067df2a04b67f5ab07dcb99b01940d7a687168d170fae62c1de79b4f5e3c93",
+    "bytes": 29808
   },
   "nutrition.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Synchronized calorie and protein trends with daily targets, coverage, and a Flexible Meal marker using fictional records.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Thirty-day calorie and protein charts with recorded gaps, goals, and Flexible Meal markers. Fictional demo data.",
     "size": [
       996,
-      1088
+      1037
     ],
-    "sha256": "13b1c38b73231dc4383e266ff9b050b36854b99da6fea1f92712fe3a1ae88b8f",
-    "bytes": 55998
+    "sha256": "f0502179e352f612a9361e72d1f2de9659b618e5fe4876ef80c80ed19fa0ea7e",
+    "bytes": 66150
   },
   "sleep.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#sleep · Fictional main sleep, nap and daily total with the stacked sleep trend.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#sleep · Seven-day sleep stage chart showing the sleep goal, an unrecorded night, and an additional sleep session. Fictional demo data.",
     "size": [
-      1262,
-      1200
+      996,
+      576
     ],
-    "sha256": "906f01917084edeaa743b7245aaba19f2bbd1f19bf0ff371f181dedfe7318d71",
-    "bytes": 69704
+    "sha256": "4e52c54201b326594ba6765191e55a8c896018992eb19bb11671faf495406b86",
+    "bytes": 35906
   },
   "progress.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Estimated calorie deficits and weekly average weight.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#progress · Ninety-day calorie deficit and weight plots with coverage and a deficit and surplus legend. Fictional demo data.",
     "size": [
-      1440,
-      960
+      996,
+      885
     ],
-    "sha256": "4d3ba52cf58ecec93768672d9690edcabae20330b747614d86c8e647457e5c83",
-    "bytes": 46528
+    "sha256": "2baea1cadd9b267602476e411dfd9b7cf6758a7e445d65a47d2355d581f42680",
+    "bytes": 41946
   },
   "strength.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Strength trend controls and previous-session comparison.",
@@ -72,13 +72,13 @@
     "bytes": 74412
   },
   "card.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Refreshed daily overview project cover.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview project thumbnail from the refreshed English demo. Fictional demo data.",
     "size": [
       1440,
       960
     ],
-    "sha256": "b9f4dd4deec85a2e8183b6a183406b27e50f0eb11342b65db802c495809a9d28",
-    "bytes": 77902
+    "sha256": "e036ca21a8dd4a993893bc836c220de1475b5cc55198019994f9a6846d14b2a3",
+    "bytes": 75368
   },
   "social-preview.png": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/ · Existing share-card layout with the refreshed demo inset.",
