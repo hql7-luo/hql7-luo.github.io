@@ -11,7 +11,7 @@ The desktop overview image uses 1265 × 960 and the mobile overview image uses 3
 - `progress.webp` · Ninety-day calorie deficit and weight plots with coverage and a deficit and surplus legend. Fictional data from demo revision `4a6b35d`.
 - `strength.webp` · Strength trend controls and previous-session comparison.
 - `activity.webp` · Stacked workout durations with a muscle-group breakdown and the main-strength weekly target using fictional records. Demo HTML SHA-256 `c9e706519ac07538ccdbf854780b841a9ee9d74d97e5e31e704fcc627343a07d`.
-- `insights.webp` · Training recommendation and expanded health evidence.
+- `insights.webp` · Daily overview with the sleep card and compact health advice, using fictional English demo records.
 - `calendar.webp` · Monthly Health Calendar and its linked daily calorie balance with gaps and completeness markers. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
 - `steps.webp` · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.
 - `walking-energy.webp` · Walking energy in the existing training card using fictional steps. Demo HTML SHA-256 `a5f8225dc28d2d56b06c3a9e7cb3800af9bede79b780b9d4c6e3835a4fda7024`.
