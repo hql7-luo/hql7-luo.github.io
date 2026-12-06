@@ -2061,6 +2061,15 @@ html[data-theme="dark"] .calendar-page {
 .cycle-advice-reason { color: var(--soft); font-size: .875rem; line-height: 1.42; }
 .cycle-advice-next { color: var(--muted); font-size: var(--type-note); border-top: 1px dashed var(--line); padding-top: 7px; margin-top: 3px; }
 .cycle-advice-next b { color: var(--soft); font-weight: 570; }
+
+/* The overview already has a card surface, so the training status reads as inline content. */
+.overview-health > .health-advice > .cycle-recommendation {
+  border-inline: 0; border-bottom: 0; border-radius: 0; padding-inline: 0; padding-bottom: 0;
+}
+.overview-health .cycle-recommendation-head h3 { color: var(--muted); font-size: .84rem; font-weight: 620; }
+.overview-health .cycle-advice-summary { gap: 3px; padding: 0; border: 0; background: transparent; }
+.overview-health .cycle-advice-summary > strong { font-size: 1rem; font-weight: 650; line-height: 1.4; }
+.overview-health .cycle-advice-next { border: 0; padding-top: 0; margin-top: 0; }
 @media (max-width: 689px) {
   .overview-health > .health-advice { order: -1; }
   .overview-health > .health-advice > .cycle-recommendation { grid-row: 2; border-top: 0; padding-top: 0; }
