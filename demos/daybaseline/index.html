@@ -1181,13 +1181,13 @@ html[lang="en"] .training-dates .calendar-day span { white-space: nowrap; overfl
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
     grid-template-rows: auto minmax(min-content, 1fr) auto auto;
     grid-template-areas: "head head" "priority training" "note training" "evidence evidence";
-    align-items: start; align-content: stretch; gap: 8px 16px;
+    align-items: start; align-content: stretch; gap: 12px 16px;
   }
   .overview-health > .health-advice > .card-head { grid-area: head; }
-  .overview-health > .health-advice > .health-priority { grid-area: priority; align-self: center; gap: 8px; }
+  .overview-health > .health-advice > .health-priority { grid-area: priority; gap: 8px; }
   .overview-health > .health-advice > .health-detail-note { grid-area: note; }
   .overview-health > .health-advice > .cycle-recommendation {
-    grid-area: training; align-self: center; padding: 0 0 0 15px; border-top: 0; border-inline-start: 1px solid var(--border);
+    grid-area: training; padding: 0 0 0 15px; border-top: 0; border-inline-start: 1px solid var(--border);
   }
   .overview-health > .health-advice > .health-disclosure { grid-area: evidence; border-top: 1px solid var(--border); }
 }
@@ -2061,15 +2061,6 @@ html[data-theme="dark"] .calendar-page {
 .cycle-advice-reason { color: var(--soft); font-size: .875rem; line-height: 1.42; }
 .cycle-advice-next { color: var(--muted); font-size: var(--type-note); border-top: 1px dashed var(--line); padding-top: 7px; margin-top: 3px; }
 .cycle-advice-next b { color: var(--soft); font-weight: 570; }
-
-/* The overview already has a card surface, so the training status reads as inline content. */
-.overview-health > .health-advice > .cycle-recommendation {
-  border-inline: 0; border-bottom: 0; border-radius: 0; padding-inline: 0; padding-bottom: 0;
-}
-.overview-health .cycle-recommendation-head h3 { color: var(--muted); font-size: .84rem; font-weight: 620; }
-.overview-health .cycle-advice-summary { gap: 3px; padding: 0; border: 0; background: transparent; }
-.overview-health .cycle-advice-summary > strong { font-size: 1rem; font-weight: 650; line-height: 1.4; }
-.overview-health .cycle-advice-next { border: 0; padding-top: 0; margin-top: 0; }
 @media (max-width: 689px) {
   .overview-health > .health-advice { order: -1; }
   .overview-health > .health-advice > .cycle-recommendation { grid-row: 2; border-top: 0; padding-top: 0; }
