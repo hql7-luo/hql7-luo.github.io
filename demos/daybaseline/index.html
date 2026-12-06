@@ -1179,14 +1179,15 @@ html[lang="en"] .training-dates .calendar-day span { white-space: nowrap; overfl
 @media (min-width: 1120px) {
   .overview-health > .health-advice {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    grid-template-rows: auto minmax(min-content, 1fr) auto auto;
     grid-template-areas: "head head" "priority training" "note training" "evidence evidence";
-    align-items: start; gap: 8px 16px;
+    align-items: start; align-content: stretch; gap: 8px 16px;
   }
   .overview-health > .health-advice > .card-head { grid-area: head; }
-  .overview-health > .health-advice > .health-priority { grid-area: priority; }
+  .overview-health > .health-advice > .health-priority { grid-area: priority; align-self: center; gap: 8px; }
   .overview-health > .health-advice > .health-detail-note { grid-area: note; }
   .overview-health > .health-advice > .cycle-recommendation {
-    grid-area: training; padding: 0 0 0 15px; border-top: 0; border-inline-start: 1px solid var(--border);
+    grid-area: training; align-self: center; padding: 0 0 0 15px; border-top: 0; border-inline-start: 1px solid var(--border);
   }
   .overview-health > .health-advice > .health-disclosure { grid-area: evidence; border-top: 1px solid var(--border); }
 }
