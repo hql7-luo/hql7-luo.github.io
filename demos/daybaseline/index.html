@@ -982,17 +982,23 @@ html[lang="en"] .food-tabs button { min-width: 0; padding-inline: 4px; white-spa
   background: var(--week-badge); color: var(--week-badge-ink);
 }
 .training-dates .training-week-day > strong + .training-tag { margin-top: 3px; }
-.training-dates { container-type: inline-size; }
+.training-dates .training-week-day { container-type: inline-size; }
 .training-dates .training-tag > span { min-width: 0; font-size: inherit; line-height: inherit; white-space: normal; overflow-wrap: anywhere; }
 .training-dates .training-tag > :is(.training-basketball-full, .training-basketball-short) { white-space: nowrap; overflow-wrap: normal; }
 .training-dates .training-basketball-short { display: none; }
-@container (max-width: 560px) {
+@container (width < 68px) {
   .training-dates .training-basketball-full { display: none; }
   .training-dates .training-basketball-short { display: inline; }
+}
+@container (width < 42px) {
+  .training-dates .training-tag > .training-basketball-short { font-size: .6875rem; }
 }
 .training-dates .training-tag svg { display: none; flex: none; }
 @media (min-width: 1250px) {
   .training-dates .training-tag svg { display: block; }
+}
+@container (width < 85px) {
+  .training-dates .training-tag[data-training-type="basketball"] svg { display: none; }
 }
 .training-day-records { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
 .training-day-records h3 { font-size: .94rem; font-weight: 700; }
