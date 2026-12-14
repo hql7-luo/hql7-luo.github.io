@@ -1,6 +1,6 @@
 # DayBaseline 2.0 image sources
 
-The images show fictional records from the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The source was the local single-file demo, SHA-256 `f616b1d5908dca1b2ca01acce1264e0c391ed33aff93bc853f4213768d0c079e`.
+The images show fictional records from the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The source was the local single-file demo, SHA-256 `bad3a339baa4f16eaacfb1f2501a8f1a91bb06d9ef62e08765adefbba64d4378`.
 
 An isolated Chrome 159.0.8154.58 session ran offline, with a fresh browser profile, English locale and a fixed Los Angeles clock (2026-12-13T17:30:00-08:00). The desktop overview uses 1440 × 960 pixels and mobile uses 390 × 844 pixels. Detail views are crops of the corresponding live controls. The social card contains the desktop overview in a separate share layout.
 
