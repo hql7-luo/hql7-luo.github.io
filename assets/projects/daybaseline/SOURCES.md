@@ -1,25 +1,24 @@
-# DayBaseline image sources
+# DayBaseline 2.0 image sources
 
-These captures use the fictional records in the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The step chart capture was bundled with demo HTML SHA-256 `be950ea487bd01714306f9ad660787b6ae3eec1da9cbb2f2ee08fae5f30a7966`. The overview captures use the nutrition overview from demo revision `a5039c7`.
+The images show fictional records from the [English demo](https://hql7-luo.github.io/demos/daybaseline/). The source was the local single-file demo, SHA-256 `f616b1d5908dca1b2ca01acce1264e0c391ed33aff93bc853f4213768d0c079e`.
 
-The desktop overview image uses 1265 × 960 and the mobile overview image uses 375 × 812. Detail crops keep the displayed measurements intact.
+An isolated Chrome 159.0.8154.58 session ran offline, with a fresh browser profile, English locale and a fixed Los Angeles clock (2026-12-13T17:30:00-08:00). The desktop overview uses 1440 × 960 pixels and mobile uses 390 × 844 pixels. Detail views are crops of the corresponding live controls. The social card contains the desktop overview in a separate share layout.
 
-- `overview.webp` · Desktop daily overview with the average calorie deficit and expanded protein sources.
-- `overview-mobile.webp` · Mobile overview in dark mode with the single-line calorie deficit and collapsed macro sources.
-- `nutrition.webp` · Thirty-day calorie and protein charts with recorded gaps, goals, and Flexible Meal markers. Fictional data from demo revision `4a6b35d`.
-- `sleep.webp` · Seven-day sleep stage chart showing the sleep goal, an unrecorded night, and an additional sleep session. Fictional data from demo revision `4a6b35d`.
-- `progress.webp` · Ninety-day calorie deficit and weight plots with coverage and a deficit and surplus legend. Fictional data from demo revision `4a6b35d`.
-- `strength.webp` · Strength trend controls and previous-session comparison.
-- `activity.webp` · Stacked workout durations with a muscle-group breakdown and the main-strength weekly target using fictional records. Demo HTML SHA-256 `c9e706519ac07538ccdbf854780b841a9ee9d74d97e5e31e704fcc627343a07d`.
-- `insights.webp` · Daily overview with the sleep card and compact health advice, using fictional English demo records.
-- `calendar.webp` · Monthly Health Calendar and its linked daily calorie balance with gaps and completeness markers. Demo HTML SHA-256 `8337c867472ada61a29df2d178fc301a0bba2a6d8c41d578c50d883c6c3b7224`.
-- `steps.webp` · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.
-- `walking-energy.webp` · Walking energy in the existing training card using fictional steps. Demo HTML SHA-256 `a5f8225dc28d2d56b06c3a9e7cb3800af9bede79b780b9d4c6e3835a4fda7024`.
-- `card.webp` · Daily overview project thumbnail from the refreshed English demo. Fictional data from demo revision `f5669fe`.
-- `social-preview.png` · Existing share-card layout with the refreshed demo inset.
+- `overview.webp` · Daily overview in light mode.
+- `card.webp` · Daily overview for the project shelf.
+- `social-preview.png` · Share layout with the desktop overview inset.
+- `insights.webp` · Daily advice and the energy trend.
+- `walking-energy.webp` · Training summary with steps and walking energy.
+- `overview-mobile.webp` · Mobile overview in dark mode.
+- `nutrition.webp` · Thirty days of calorie and protein charts.
+- `personal-meals.webp` · Meal shortcuts with the source and meal selectors.
+- `sleep.webp` · Seven-day sleep trend with sleep stages.
+- `progress.webp` · Ninety-day view of weekly weight and calorie balance.
+- `strength.webp` · Strength trends and exercise filters.
+- `activity.webp` · Workout time and muscle group distribution.
+- `personal-plan.webp` · Suggested workout in the training log.
+- `steps.webp` · Step history in dark mode.
+- `calendar.webp` · Health calendar with daily balance chart.
+- `personal-events.webp` · Health event form opened for a calendar day.
 
-- `personal-plan.webp` · Suggested workouts in the current English demo, using fictional data.
-- `personal-meals.webp` · Meal shortcuts in the current English demo, using fictional data.
-- `personal-events.webp` · Health events in the current English demo, using fictional data.
-
-`visual-hashes.json` records the dimensions, SHA-256 and file size of each image.
+See `visual-hashes.json` for source routes, image dimensions, SHA-256 and byte counts.
