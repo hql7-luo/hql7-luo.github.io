@@ -5,8 +5,8 @@
       1440,
       960
     ],
-    "sha256": "643ecd4c68f0f97fd175da1843373e0ec29d6e59eb2ca45707decb0c600eb301",
-    "bytes": 93006
+    "sha256": "3b1551a6866dcacc35c160bfbe8f82d0de45eb4290c99e079a52a3f1f51c850e",
+    "bytes": 92824
   },
   "card.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview for the project shelf. Fictional demo data.",
@@ -14,8 +14,8 @@
       1440,
       960
     ],
-    "sha256": "643ecd4c68f0f97fd175da1843373e0ec29d6e59eb2ca45707decb0c600eb301",
-    "bytes": 93006
+    "sha256": "3b1551a6866dcacc35c160bfbe8f82d0de45eb4290c99e079a52a3f1f51c850e",
+    "bytes": 92824
   },
   "social-preview.png": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Share layout with the desktop overview inset. Fictional demo data.",
@@ -23,8 +23,8 @@
       1200,
       630
     ],
-    "sha256": "7fb4ccdc008028e0293a9e4bb9b140e7bd072f99a77cb70dba82200bf684640e",
-    "bytes": 104569
+    "sha256": "b0427a5c48f76e7e126ddcc92cb68d1fe960dd1611fb629a2c9f34087ccb7ac3",
+    "bytes": 105192
   },
   "insights.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily advice and the energy trend. Fictional demo data.",
@@ -32,8 +32,8 @@
       1140,
       427
     ],
-    "sha256": "f44ddd8b5068dba53e3b92b1724f35dcac14c0073b988ee41f2ae446ec6e5f34",
-    "bytes": 48060
+    "sha256": "467f3cdfb22b8885c52ac6c6157a35d964d36a515fa620e0ab07b932ea71c549",
+    "bytes": 47770
   },
   "walking-energy.webp": {
     "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Training summary with steps and walking energy. Fictional demo data.",
