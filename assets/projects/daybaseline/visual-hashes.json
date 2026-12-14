@@ -1,146 +1,146 @@
 {
   "overview.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Desktop daily overview with the average calorie deficit and expanded protein sources. Fictional demo data.",
-    "size": [
-      1265,
-      960
-    ],
-    "sha256": "769c806d335f8e248307de4ebebac9ffc9db662228447fc84caac790f2c72251",
-    "bytes": 58560
-  },
-  "overview-mobile.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Mobile daily overview in dark mode with the single-line calorie deficit and collapsed macro sources. Fictional demo data.",
-    "size": [
-      375,
-      812
-    ],
-    "sha256": "14351749d5cdfa8075f88e0b3427c5d2c8351b71f6ca3dd80707750e0a5251c3",
-    "bytes": 33148
-  },
-  "nutrition.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Thirty-day calorie and protein charts with recorded gaps, goals, and Flexible Meal markers. Fictional demo data.",
-    "size": [
-      996,
-      1037
-    ],
-    "sha256": "f0502179e352f612a9361e72d1f2de9659b618e5fe4876ef80c80ed19fa0ea7e",
-    "bytes": 66150
-  },
-  "sleep.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#sleep · Seven-day sleep stage chart showing the sleep goal, an unrecorded night, and an additional sleep session. Fictional demo data.",
-    "size": [
-      996,
-      576
-    ],
-    "sha256": "4e52c54201b326594ba6765191e55a8c896018992eb19bb11671faf495406b86",
-    "bytes": 35906
-  },
-  "progress.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#progress · Ninety-day calorie deficit and weight plots with coverage and a deficit and surplus legend. Fictional demo data.",
-    "size": [
-      996,
-      885
-    ],
-    "sha256": "2baea1cadd9b267602476e411dfd9b7cf6758a7e445d65a47d2355d581f42680",
-    "bytes": 41946
-  },
-  "strength.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Strength trend controls and previous-session comparison.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview in light mode. Fictional demo data.",
     "size": [
       1440,
       960
     ],
-    "sha256": "1aca0cfbca90c758629cac60fe5b68af40c251b3aac90f719e10216e3a9fabc2",
-    "bytes": 33426
-  },
-  "activity.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#training · Stacked workout durations with a muscle-group breakdown and the main-strength weekly target using fictional records.",
-    "size": [
-      534,
-      836
-    ],
-    "sha256": "2960ab1e373ee08d8a63ea68c0a2f68406d8ebf2795a44d780c6f231f667e5e3",
-    "bytes": 36704
-  },
-  "insights.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Sleep and compact daily health advice. Fictional demo data.",
-    "size": [
-      1228,
-      390
-    ],
-    "sha256": "9fd36418c5e39a33c2a4943ce4eb25823b1454044e2d4a75676a9e95b6a6a4e2",
-    "bytes": 49384
+    "sha256": "643ecd4c68f0f97fd175da1843373e0ec29d6e59eb2ca45707decb0c600eb301",
+    "bytes": 93006
   },
   "card.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview project thumbnail from the refreshed English demo. Fictional demo data.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily overview for the project shelf. Fictional demo data.",
     "size": [
       1440,
       960
     ],
-    "sha256": "e036ca21a8dd4a993893bc836c220de1475b5cc55198019994f9a6846d14b2a3",
-    "bytes": 75368
+    "sha256": "643ecd4c68f0f97fd175da1843373e0ec29d6e59eb2ca45707decb0c600eb301",
+    "bytes": 93006
   },
   "social-preview.png": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Existing share-card layout with the refreshed demo inset.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Share layout with the desktop overview inset. Fictional demo data.",
     "size": [
       1200,
       630
     ],
-    "sha256": "25137e4a8dcf76ed0936759a7bde8b04e341af12dbce78be61cf0255c39bcee1",
-    "bytes": 155263
+    "sha256": "7fb4ccdc008028e0293a9e4bb9b140e7bd072f99a77cb70dba82200bf684640e",
+    "bytes": 104569
   },
-  "calendar.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Monthly Health Calendar and its linked daily calorie balance with gaps and completeness markers.",
+  "insights.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Daily advice and the energy trend. Fictional demo data.",
     "size": [
-      1440,
-      960
+      1140,
+      427
     ],
-    "sha256": "46e74bac4287673c1b7a1e2828ae534f8956cd3835f26fb17b0dea9c3fbf2d4c",
-    "bytes": 39466
-  },
-  "steps.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Seven-day step counts with bar labels, a recorded zero and a partial day, using fictional records.",
-    "size": [
-      1208,
-      454
-    ],
-    "sha256": "3f6b4793ce26e3d9085360a2eebf61c3bc16af69b164bbadbd3a075fab2efe23",
-    "bytes": 21124
+    "sha256": "f44ddd8b5068dba53e3b92b1724f35dcac14c0073b988ee41f2ae446ec6e5f34",
+    "bytes": 48060
   },
   "walking-energy.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Daily overview walking energy from a fictional Apple Health snapshot.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Training summary with steps and walking energy. Fictional demo data.",
     "size": [
-      558,
-      366
+      501,
+      353
     ],
-    "sha256": "a11a0ed43cadf201145a0abeb3ee6ee4bff19d26ce202776702b52f338703cd7",
-    "bytes": 20776
+    "sha256": "7d309e6c4bf15bc38ddc3af0d2e1a8dc61aa58ebd69ebad362faf3b32ae68264",
+    "bytes": 19158
   },
-  "personal-plan.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Suggested workouts using fictional data.",
+  "overview-mobile.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#today · Mobile overview in dark mode. Fictional demo data.",
     "size": [
-      1228,
-      285
+      390,
+      844
     ],
-    "sha256": "802f702abcce23c52e93041aa8ba0a394a7366fb725c4c5d09ea66f06e10d43c",
-    "bytes": 13016
+    "sha256": "0b9864f85a757330f625df65dea7f277fbf047c191e15635d15c83aff2b7a808",
+    "bytes": 35842
+  },
+  "nutrition.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Thirty days of calorie and protein charts. Fictional demo data.",
+    "size": [
+      1052,
+      1150
+    ],
+    "sha256": "5213a28fde87b5bdcf745a3a8807c80964f95d0d38a95a58a51c8110fae96317",
+    "bytes": 79354
   },
   "personal-meals.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Meal shortcuts using fictional data.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#food · Meal shortcuts with the source and meal selectors. Fictional demo data.",
     "size": [
-      1228,
-      498
+      1052,
+      593
     ],
-    "sha256": "fe1c04d30faef7cec8dd92aec9373060faeaff5ea1baf9db10e28f45de4e3d87",
-    "bytes": 20146
+    "sha256": "c74aa096d6f781e25bd4488d7bddf092923eed28b5c2e11c06375819e32e3103",
+    "bytes": 29048
+  },
+  "sleep.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#sleep · Seven-day sleep trend with sleep stages. Fictional demo data.",
+    "size": [
+      1052,
+      560
+    ],
+    "sha256": "2671c5b577b5de2aeed0bacbd04fa98ce43f9d77b7c2ec602ce4e776c935f3a8",
+    "bytes": 36442
+  },
+  "progress.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#progress · Ninety-day view of weekly weight and calorie balance. Fictional demo data.",
+    "size": [
+      1052,
+      860
+    ],
+    "sha256": "71f1cf7324d6f1b316156a11c0c878632dc4e8ec617001a9f2dcd8c1dfd4be55",
+    "bytes": 43086
+  },
+  "strength.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#training · Strength trends and exercise filters. Fictional demo data.",
+    "size": [
+      518,
+      996
+    ],
+    "sha256": "f2fbae57aa4e6e12dad362a1d1141e9b8cce81e10a77641767cb4282712b5c26",
+    "bytes": 33254
+  },
+  "activity.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#training · Workout time and muscle group distribution. Fictional demo data.",
+    "size": [
+      567,
+      785
+    ],
+    "sha256": "02fbbbab6fac69da05f4ef960a6b26af53795457494b67484d1e34541bc2e59e",
+    "bytes": 45014
+  },
+  "personal-plan.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#training · Suggested workout in the training log. Fictional demo data.",
+    "size": [
+      1140,
+      301
+    ],
+    "sha256": "8450a84bd445bb32cf8a4b25f965b6f8be91cbde152664229f578ecb1fcfc24a",
+    "bytes": 15164
+  },
+  "steps.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#training · Step history in dark mode. Fictional demo data.",
+    "size": [
+      1140,
+      427
+    ],
+    "sha256": "af7711cc66d501b8a010fa9b0bbd407612656648f90018d6a4d8f12cf5bc9793",
+    "bytes": 19992
+  },
+  "calendar.webp": {
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#calendar · Health calendar with daily balance chart. Fictional demo data.",
+    "size": [
+      1052,
+      1320
+    ],
+    "sha256": "2969cc4f6ee396704f79b93102de96f469d8da55053570d6c5a207f25853940d",
+    "bytes": 81222
   },
   "personal-events.webp": {
-    "source": "https://hql7-luo.github.io/demos/daybaseline/ · Health events using fictional data.",
+    "source": "https://hql7-luo.github.io/demos/daybaseline/#calendar · Health event form opened for a calendar day. Fictional demo data.",
     "size": [
-      623,
-      204
+      622,
+      485
     ],
-    "sha256": "c12b1122c8fadef7743ad6f23611ad557caff15ee2fe6faac763c94f67c3464e",
-    "bytes": 6704
+    "sha256": "cf34787c473d0b482b129e759e6b9a537f23a695ed2388653082e87cdb9e8d6b",
+    "bytes": 12422
   }
 }
