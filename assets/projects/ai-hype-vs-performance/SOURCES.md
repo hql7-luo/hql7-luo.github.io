@@ -4,7 +4,7 @@ Published real-data snapshot from https://github.com/hql7-luo/ai-hype-vs-perform
 
 - `explorer.json`: selected fields from `data/processed/panel.csv`; 3,910 filings, 498 issuers. Missing outcomes stay null. Values are preserved without imputation.
 - PNGs: original ggplot2 outputs; no visual or numerical edits.
-- Full report and linked CSV evidence: copied from the same saved source snapshot. The contact email in the report was updated in commit `58955f1`.
+- Full report and linked CSV evidence: copied from the same saved source snapshot. The contact email in the report was updated in commit `58955f1`. A style rule that wraps long labels on phones was added in commit `15f9aed`.
 - The browser explorer aggregates available filing observations by filing year. It does not run R, estimate regressions, or retrieve new SEC/Yahoo data. Shiny remains available in the source repository for local use.
 
 PNG SHA-256:
