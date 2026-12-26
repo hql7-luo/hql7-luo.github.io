@@ -7,7 +7,7 @@ import { runInNewContext } from 'node:vm';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://hql7-luo.github.io';
 // These paths are separate repositories' Pages deployments, checked as external links.
-const projectSites = new Set(['china-brands-going-global', 'llm-selection-roi',
+const projectSites = new Set(['china-brands-going-global', 'late-delivery-reviews-sql', 'llm-selection-roi',
   'rideshare-platform-economics', 'tariff-sourcing-decision', 'what-to-eat-today']);
 const redirects = new Map([
   ['projects/cut-log.html', 'projects/daybaseline.html'],

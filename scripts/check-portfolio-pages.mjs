@@ -32,7 +32,7 @@ for (const file of pages) {
   if (attr === 'src') images++;
  }
  // app.js adds ?lang= to bilingual demo links marked with data-lang-link.
- for (const [tag, href] of html.matchAll(/<a\b[^>]*\bhref="((?:https:\/\/hql7-luo\.github\.io\/|(?:\.\.\/)?)(?:demos\/|tariff-sourcing-decision\/|china-brands-going-global\/|rideshare-platform-economics\/|llm-selection-roi\/|what-to-eat-today\/)[^"]*)"[^>]*>/g)) {
+ for (const [tag, href] of html.matchAll(/<a\b[^>]*\bhref="((?:https:\/\/hql7-luo\.github\.io\/|(?:\.\.\/)?)(?:demos\/|tariff-sourcing-decision\/|china-brands-going-global\/|rideshare-platform-economics\/|late-delivery-reviews-sql\/|llm-selection-roi\/|what-to-eat-today\/)[^"]*)"[^>]*>/g)) {
   if (/(^|\/)demos\/daybaseline\//.test(href)) {
    assert(tag.includes('hreflang="en"') && !tag.includes('data-lang-link') && !/[?&]lang=/.test(href),
     `${file}: DayBaseline demo link must be English-only`);
